@@ -122,6 +122,13 @@ dl.kind dt{font-weight:700;color:var(--navy)}
 
 .alert .bg{background:#fff;border-left:4px solid #b42318;padding:14px 18px;margin:0 0 18px;font-size:15.5px}
 .alert .bg b{display:block;color:#7a1a12;font-size:14px;letter-spacing:.06em;margin-bottom:2px}
+
+.pv{margin:6px 0 22px}
+.pv .cap{font-size:14.5px;font-weight:700;color:#7a1a12;margin-bottom:8px}
+.kz-yt{position:relative;display:block;width:100%;max-width:720px;aspect-ratio:16/9;border:0;padding:0;margin:0;cursor:pointer;border-radius:6px;background:#0b1626 center/cover no-repeat;box-shadow:0 4px 14px rgba(11,35,64,.15)}
+.kz-yt::after{content:"";position:absolute;left:50%;top:50%;width:68px;height:48px;margin:-24px 0 0 -34px;border-radius:12px;background:rgba(200,0,0,.9) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l8 5-8 5z' fill='%23fff'/%3E%3C/svg%3E") center/30px no-repeat}
+.kz-yt:hover::after,.kz-yt:focus-visible::after{background-color:#e00}
+.pv iframe{display:block;width:100%;max-width:720px;aspect-ratio:16/9;border:0;border-radius:6px}
 </style>
 </head>
 <body>
@@ -146,6 +153,7 @@ dl.kind dt{font-weight:700;color:var(--navy)}
   <div class="container"><div class="box">
     <span class="tag">取引先の皆様へ　とくにご注意ください</span>
     <h2>反社会的勢力との関係を「ほのめかす」言動も、<br>当社は一切認めません</h2>
+    <div class="pv" id="policyVideo"><p class="cap">▶ この内容を動画（読み上げ・約4分30秒）でもご覧いただけます</p><button type="button" class="kz-yt" data-yt="FyPOCdIIbOo" data-kz="kihon_houshin" data-title="反社会的勢力の排除およびハラスメント防止に関する基本方針（読み上げ）" style="background-image:url(policy-douga.jpg)" aria-label="基本方針の読み上げ動画を再生"></button></div>
     <div class="bg"><b>本方針を定めた背景</b>当社はこれまで小川町公共工事の入札に参加するなかで、工事にかかわる一部の関係者から、反社会的勢力とのつながりをほのめかし、自らの立場を誇示するかのような言動に接したことがございます。当社はそうした言動に屈することなく、毅然と対応してまいりました。しかし同時に、このような威圧によって、取引の対等性や入札の公正さが損なわれることがあってはならないとの思いを強くいたしました。そこで、当社の姿勢を広く明らかにし、すべての取引先の皆様と公正で健全な関係を築くため、ここに明記するものです。</div>
     <div class="bg"><b>当社が把握している事案と、今後の対応</b>ある事業者が、取引先に対して「自社にはその筋の人間がいるから、そちらへ行かせる」との趣旨を告げ、その後、関係者とみられる人物が実際に取引先を訪れたうえで、支払いが一時遅らされたとの申告を、当社は当該取引先から受けております。当社は、取引先の証言を含む関係資料を保全しております。<br>現時点では、当該事業者に勤務する従業員の方々やそのご家族の生活への影響を考慮し、告発は差し控えております。しかしながら、今後、同様の言動が確認された場合には、警察その他の関係機関に対し、告発を含めた法的措置を速やかに講じる所存です。<br>また、別の事業者が、入札に関して「落札しても、掘削作業はさせない」との趣旨を告げられたとの話も、当社は聞き及んでおります。このような言動は、入札の公正を著しく害するものであり、当社は決して容認いたしません。</div>
     <p>当社は、相手方が実際に反社会的勢力であるか否かにかかわらず、反社会的勢力との関係や交際をほのめかし、その威力を背景に自らを有利な立場に置こうとする言動並びに当社に対する圧力を、反社会的勢力による不当要求と同等のものとして取り扱います。元請・下請・資材納入業者など、工事にかかわる取引先およびその役員・従業員・関係者であっても、例外はありません。</p>
@@ -294,5 +302,6 @@ dl.kind dt{font-weight:700;color:var(--navy)}
     <p class="cp">© 2026 ARAI SETSUBI KOGYO CO., LTD.</p>
   </div>
 </footer>
+<script>(function(){var s=document.getElementById('policyVideo');if(!s)return;var b=s.querySelector('button.kz-yt');b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.getAttribute('data-yt')+'?autoplay=1&rel=0&playsinline=1';f.title=b.getAttribute('data-title');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;b.parentNode.replaceChild(f,b);try{window.dataLayer=window.dataLayer||[];(function(){window.dataLayer.push(arguments);})('event','douga_'+b.getAttribute('data-kz'),{video_title:b.getAttribute('data-title')});}catch(e){}});})();</script>
 </body>
 </html>
