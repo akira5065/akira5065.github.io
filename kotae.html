@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>積算の答え合わせ（開札ごとの成績・外れも全部）｜積算技術研究室｜株式会社新井設備工業</title>
+<meta name="description" content="株式会社新井設備工業 積算技術研究室の答え合わせ。入札前に出した予定価格・最低制限価格の見込みを、開札後に公表された値と比べた結果を、外れた工事も含めて全部載せています。使った積算ソフト（ATLUS NEXT・Gaia Cloud・頂）も工事ごとに書いています。">
+<link rel="canonical" href="https://akira5065.github.io/kotae.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="株式会社新井設備工業">
+<meta property="og:title" content="積算の答え合わせ（開札ごとの成績）｜株式会社新井設備工業">
+<meta property="og:url" content="https://akira5065.github.io/kotae.html">
+<meta property="og:image" content="https://akira5065.github.io/img/og_image.jpg">
+<meta property="og:locale" content="ja_JP">
+<script>
+// 自社閲覧を数えない設定：?nocount=on で有効、?nocount=off で解除（端末ごとに保存。今までのページと同じ仕組み）
+(function () { try {
+  var q = new URLSearchParams(location.search).get('nocount');
+  if (q === 'on') localStorage.setItem('arai_nocount', '1');
+  if (q === 'off') localStorage.removeItem('arai_nocount');
+  if (localStorage.getItem('arai_nocount') === '1') window['ga-disable-G-9C9WRX34W8'] = true;
+  if (q === 'on') alert('この端末の閲覧は、今後アクセス解析に数えません。');
+  if (q === 'off') alert('この端末の閲覧を、再びアクセス解析に数えます。');
+} catch (e) {} })();
+// アクセス解析（Google アナリティクス）。公開サイトの上でだけ動かす（手元で確かめるときは数えない）
+if (/github\.io$/.test(location.hostname)) {
+  var ga = document.createElement('script'); ga.async = true;
+  ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-9C9WRX34W8'; document.head.appendChild(ga);
+  window.dataLayer = window.dataLayer || []; window.gtag = function () { dataLayer.push(arguments); };
+  gtag('js', new Date()); gtag('config', 'G-9C9WRX34W8');
+}
+</script><style>
+/* トップページ（index.html）と同じ色・文字に合わせた方針ページ */
+:root{
+  --navy:#0b2340; --blue:#1b6fc2; --water:#38a3d6; --sky:#e8f3fa;
+  --ink:#1b2733; --sub:#5a6876; --line:#dfe6ec; --bg:#f5f8fb; --white:#fff;
+  --sans:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+  --serif:"Shippori Mincho","Yu Mincho","Hiragino Mincho ProN",serif;
+  --en:"Montserrat","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{font-family:var(--sans);color:var(--ink);background:var(--white);line-height:1.95;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+.container{max-width:960px;margin:0 auto;padding:0 24px}
+@media (max-width:600px){.container{padding:0 16px}}
+
+/* 頭 */
+.hd{position:sticky;top:0;z-index:50;height:72px;display:flex;align-items:center;background:rgba(255,255,255,.97);box-shadow:0 1px 0 var(--line)}
+.hd .in{max-width:1400px;margin:0 auto;width:100%;padding:0 24px;display:flex;align-items:center;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy)}
+.brand svg{width:38px;height:38px;flex:none}
+.brand b{display:block;font-size:16px;letter-spacing:.06em;line-height:1.3}
+.brand small{display:block;font-family:var(--en);font-size:9px;letter-spacing:.22em;color:var(--sub);font-weight:600}
+.hd .back{margin-left:auto;text-decoration:none;font-size:14px;font-weight:700;color:var(--navy);border:1px solid var(--line);border-radius:999px;padding:9px 18px;white-space:nowrap}
+.hd .back:hover{border-color:var(--water)}
+
+/* 表題 */
+.pt{background:var(--navy);color:#fff;padding:64px 0 56px;position:relative;overflow:hidden}
+.pt::after{content:"";position:absolute;right:-80px;bottom:-120px;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(56,163,214,.35),rgba(56,163,214,0) 70%)}
+.pt .en{font-family:var(--en);font-size:12px;letter-spacing:.24em;color:var(--water);font-weight:700}
+.pt h1{font-family:var(--serif);font-size:clamp(24px,3.4vw,36px);line-height:1.6;letter-spacing:.06em;margin-top:10px;position:relative;z-index:1}
+.pt h1 span{display:inline-block}
+.crumb{font-size:12.5px;color:rgba(255,255,255,.65);margin-top:18px;position:relative;z-index:1}
+.crumb a{text-decoration:none}
+
+/* 目次 */
+.toc{background:var(--bg);border-bottom:1px solid var(--line)}
+.toc ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 10px;padding:18px 0}
+.toc a{display:inline-block;text-decoration:none;font-size:14px;font-weight:500;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 18px}
+.toc a:hover{border-color:var(--water)}
+
+/* 本文 */
+.doc{padding:56px 0 24px}
+.chap{margin-bottom:64px}
+.chap>h2{font-family:var(--serif);font-size:clamp(22px,2.6vw,28px);color:var(--navy);letter-spacing:.06em;line-height:1.55;padding-bottom:14px;border-bottom:2px solid var(--navy);margin-bottom:28px}
+.chap>h2 small{display:block;font-family:var(--en);font-size:11.5px;letter-spacing:.22em;color:var(--water);font-weight:700;margin-bottom:4px}
+.pre{font-size:16.5px;margin-bottom:12px}
+.item{padding:22px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:0}
+.item h3{font-size:17.5px;color:var(--navy);letter-spacing:.04em;line-height:1.6;display:flex;gap:12px;align-items:baseline;margin-bottom:6px}
+.item h3 .n{font-family:var(--en);font-size:15px;color:var(--water);font-weight:700;flex:none}
+.item p+p{margin-top:8px}
+ul.dot{list-style:none;margin:10px 0 4px}
+ul.dot li{position:relative;padding-left:1.3em;margin:5px 0}
+ul.dot li::before{content:"";position:absolute;left:.25em;top:.85em;width:6px;height:6px;border-radius:50%;background:var(--water)}
+dl.kind{margin:10px 0 4px}
+dl.kind div{display:grid;grid-template-columns:13em 1fr;gap:16px;padding:12px 0;border-top:1px dashed var(--line)}
+dl.kind dt{font-weight:700;color:var(--navy)}
+@media (max-width:640px){dl.kind div{grid-template-columns:1fr;gap:2px}}
+.note{background:var(--sky);border-radius:6px;padding:16px 20px;margin-top:14px;font-size:15px}
+.sign{margin-top:8px;padding:28px 0 0;border-top:1px solid var(--line);text-align:right;font-family:var(--serif);color:var(--navy);line-height:2}
+.sign .d{font-family:var(--sans);font-size:14px;color:var(--sub)}
+.ask{margin:40px 0 72px;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:24px 26px;display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center}
+.ask b{color:var(--navy)}
+.ask .tel{font-family:var(--en);font-size:22px;font-weight:700;color:var(--navy);text-decoration:none;white-space:nowrap}
+
+/* 足もと（トップページと同じ） */
+.ft{background:#071729;color:rgba(255,255,255,.7);padding:48px 0 40px;font-size:13.5px}
+.ft .row{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.ft .brand{color:#fff}.ft .brand small{color:rgba(255,255,255,.55)}
+.ft address{font-style:normal;margin-top:14px;line-height:2}
+.ft nav{display:grid;grid-template-columns:repeat(3,auto);gap:8px 30px;align-content:start}
+.ft nav a{text-decoration:none;color:rgba(255,255,255,.8)}
+.ft nav a:hover{color:#fff}
+.ft nav a.now{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.ft .cp{margin-top:36px;padding-top:18px;border-top:1px solid rgba(255,255,255,.1);font-family:var(--en);font-size:11.5px;letter-spacing:.1em}
+@media (max-width:700px){.ft nav{grid-template-columns:repeat(2,auto)}}
+
+.alert{padding:40px 0 8px}
+.alert .box{border:3px solid #b42318;border-radius:8px;background:#fff8f6;padding:28px 30px}
+.alert .tag{display:inline-block;background:#b42318;color:#fff;font-size:13px;font-weight:700;letter-spacing:.06em;border-radius:999px;padding:3px 14px}
+.alert h2{font-family:var(--serif);font-size:clamp(21px,2.5vw,27px);color:#7a1a12;letter-spacing:.05em;line-height:1.55;margin:12px 0 14px}
+.alert h3{font-size:16.5px;color:var(--navy);margin:20px 0 4px}
+.alert ul.dot li::before{background:#b42318}
+.alert .strong{font-weight:700;color:#7a1a12;margin-top:16px}
+@media (max-width:600px){.alert .box{padding:22px 18px}}
+
+.alert .bg{background:#fff;border-left:4px solid #b42318;padding:14px 18px;margin:0 0 18px;font-size:15.5px}
+.alert .bg b{display:block;color:#7a1a12;font-size:14px;letter-spacing:.06em;margin-bottom:2px}
+</style><style>
+.lead{font-size:17px;margin-bottom:8px}
+.pic2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:22px 0 6px}
+.pic2 figure{margin:0}.pic2 img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;display:block}
+.pic2 figcaption{font-size:13.5px;color:var(--sub);margin-top:6px}
+@media (max-width:600px){.pic2{grid-template-columns:1fr}}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:8px}
+.cards div{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.cards b{display:block;color:var(--navy);font-size:16.5px;margin-bottom:4px}
+@media (max-width:640px){.cards{grid-template-columns:1fr}}
+ol.flow{list-style:none;counter-reset:f;margin-top:6px}
+ol.flow li{counter-increment:f;position:relative;padding:12px 0 12px 3em;border-bottom:1px dashed var(--line)}
+ol.flow li::before{content:counter(f);position:absolute;left:0;top:12px;width:2em;height:2em;border-radius:50%;background:var(--navy);color:#fff;font-family:var(--en);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px}
+ol.flow b{color:var(--navy)}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{cursor:pointer;font-weight:700;color:var(--navy);list-style:none;padding-right:1.5em;position:relative}
+.faq summary::after{content:"＋";position:absolute;right:0;color:var(--water)}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin-top:8px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.links a{text-decoration:none;font-weight:700;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 18px;font-size:14.5px}
+.links a:hover{border-color:var(--water)}
+.cta{background:var(--navy);color:#fff;border-radius:8px;padding:30px 28px;margin:8px 0 72px}
+.cta h2{font-family:var(--serif);font-size:clamp(20px,2.4vw,26px);letter-spacing:.05em;line-height:1.6}
+.cta p{margin-top:8px;color:rgba(255,255,255,.85)}
+.cta .tel{display:inline-block;margin-top:14px;font-family:var(--en);font-size:28px;font-weight:800;color:#fff;text-decoration:none;letter-spacing:.04em}
+.cta .tel::before{content:"☎ ";font-size:22px}
+.cta .btn{display:inline-block;margin:14px 0 0 18px;background:var(--water);color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:10px 22px;vertical-align:middle}
+@media (max-width:600px){.cta .btn{margin-left:0}}
+</style><style>
+.stat{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:10px}
+.stat div{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.stat b{display:block;font-size:30px;color:var(--navy);line-height:1.2}
+@media (max-width:640px){.stat{grid-template-columns:1fr}}
+.rule{border:2px solid #b45309;border-radius:8px;padding:16px 20px;margin-top:14px;font-weight:700}
+.qr{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin-top:14px}
+.qr img{width:150px;height:150px;border:1px solid var(--line);border-radius:6px;background:#fff}
+.mailbtn{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:12px 24px;margin-top:10px}
+.mailbtn:hover{opacity:.9}
+.mailaddr{font-size:18px;font-weight:700;word-break:break-all}
+ol.steps{margin:10px 0 4px 1.4em}
+ol.steps li{margin:6px 0}
+</style>
+<style>
+.stat{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:6px 0 10px}
+.stat div{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:16px 18px;font-size:14.5px}
+.stat b{display:block;font-family:var(--en);font-size:26px;color:var(--navy);line-height:1.4}
+@media (max-width:700px){.stat{grid-template-columns:1fr}}
+.tw{overflow-x:auto;margin-top:10px;border:1px solid var(--line);border-radius:6px}
+table.k{border-collapse:collapse;width:100%;font-size:13.5px;line-height:1.6}
+table.k th,table.k td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.k thead th{background:var(--navy);color:#fff;font-weight:700;white-space:nowrap;position:sticky;top:0}
+table.k tbody tr:nth-child(even){background:#fafcfd}
+table.k td.n{text-align:right;white-space:nowrap;font-family:var(--en)}
+table.k td.d{white-space:nowrap;font-family:var(--en)}
+table.k td.nm{min-width:16em}
+table.k td.ok{color:#0f7a3c;font-weight:700}
+table.k td.mid{color:#9a6a00;font-weight:700}
+table.k td.ng{color:#b42318;font-weight:700}
+table.s th{background:var(--sky)!important;color:var(--navy)!important}
+.sw{display:inline-block;font-size:11.5px;font-weight:700;color:var(--navy);background:var(--sky);border-radius:999px;padding:1px 9px;margin:1px 3px 1px 0;white-space:nowrap}
+</style>
+</head>
+<body>
+
+<header class="hd">
+  <div class="in">
+    <a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#0b2340"/><path d="M20 7c4.6 6 7 10 7 13.3A7 7 0 0 1 13 20.3C13 17 15.4 13 20 7z" fill="#38a3d6"/><path d="M6 31h28" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg><span><b>株式会社新井設備工業</b><small>ARAI SETSUBI KOGYO</small></span></a>
+    <a class="back" href="index.html">トップへ戻る</a>
+  </div>
+</header>
+
+<section class="pt">
+  <div class="container">
+    <p class="en">ESTIMATE RECORD</p>
+    <h1><span>積算の答え合わせ。</span><span>外れた工事も、全部載せます。</span></h1>
+    <p class="crumb"><a href="index.html">トップ</a>　＞　<a href="sekisan.html">積算技術研究室</a>　＞　答え合わせの成績</p>
+  </div>
+</section>
+
+<nav class="toc" aria-label="この頁の目次">
+  <div class="container"><ul><li><a href="#matome">まとめ</a></li><li><a href="#soft">使ったソフト別</a></li><li><a href="#ichiran">工事ごとの結果</a></li><li><a href="#mikata">見方</a></li></ul></div>
+</nav>
+
+<main class="doc"><div class="container">
+
+<section class="chap" id="matome"><h2><small>SUMMARY</small>まとめ（2026年12月8日現在）</h2>
+<div class="stat">
+<div><b>93件</b>入札前の見込みと、開札後の公表値を比べた工事</div>
+<div><b>50件（54%）</b>予定価格との差が ±1%以内</div>
+<div><b>8件</b>予定価格が1円まで一致</div>
+</div>
+<div class="tw"><table class="k s"><thead><tr><th>発注者</th><th>件数</th><th>予定価格 1円まで一致</th><th>±1%以内</th><th>±2%以内</th><th>差の平均</th><th>高め(+)・低め(−)の癖</th></tr></thead><tbody>
+<tr><th>全部</th><td>93件</td><td>8件</td><td>50件（54%）</td><td>56件（60%）</td><td>4.51%</td><td>-2.17%</td></tr><tr><th>埼玉県</th><td>49件</td><td>5件</td><td>28件（57%）</td><td>34件（69%）</td><td>2.54%</td><td>+0.10%</td></tr><tr><th>市町村など</th><td>44件</td><td>3件</td><td>22件（50%）</td><td>22件（50%）</td><td>6.70%</td><td>-4.70%</td></tr>
+</tbody></table></div>
+<p style="margin-top:10px;font-size:14px">入札前に記録して、後から直していない見込みだけを数えています。開札のたびに、この頁を作り直しています。</p>
+</section>
+
+<section class="chap" id="soft"><h2><small>SOFTWARE</small>使った積算ソフト別の成績</h2>
+<p class="pre">当社は、自社で作った自動積算の道具で1回目を出し、そのあと3つの積算ソフト（ATLUS NEXT・Gaia Cloud・頂）で単価や計算を確かめています。工事ごとに、どのソフトで確かめたかを書いています。</p>
+<div class="tw"><table class="k s"><thead><tr><th>使った積算ソフト</th><th>件数</th><th>予定価格 1円まで一致</th><th>±1%以内</th><th>±2%以内</th><th>差の平均</th><th>高め(+)・低め(−)の癖</th></tr></thead><tbody>
+<tr><th>ATLUS NEXT・頂</th><td>3件</td><td>0件</td><td>2件（67%）</td><td>2件（67%）</td><td>2.90%</td><td>-2.49%</td></tr><tr><th>頂</th><td>2件</td><td>0件</td><td>0件（0%）</td><td>0件（0%）</td><td>11.16%</td><td>+1.70%</td></tr><tr><th>ATLUS NEXT</th><td>2件</td><td>0件</td><td>1件（50%）</td><td>2件（100%）</td><td>0.81%</td><td>+0.81%</td></tr><tr><th>Gaia Cloud</th><td>1件</td><td>0件</td><td>1件（100%）</td><td>1件（100%）</td><td>0.81%</td><td>+0.81%</td></tr><tr><th>ATLUS NEXT・Gaia Cloud・頂</th><td>1件</td><td>0件</td><td>1件（100%）</td><td>1件（100%）</td><td>0.37%</td><td>+0.37%</td></tr><tr><th>当社の自動積算のみ</th><td>84件</td><td>8件</td><td>45件（54%）</td><td>50件（60%）</td><td>4.59%</td><td>-2.39%</td></tr>
+</tbody></table></div>
+<p style="margin-top:10px;font-size:14px">「当社の自動積算のみ」は、3つのソフトのどれも使わずに出した見込みです。ソフトが計算した金額そのものは載せていません。</p>
+</section>
+
+<section class="chap" id="ichiran"><h2><small>RESULTS</small>工事ごとの結果（新しい順）</h2>
+<div class="tw"><table class="k"><thead><tr><th>開札日</th><th>発注者</th><th>工事名</th><th>使った積算ソフト</th><th>当社の見込み<br>予定価格</th><th>公表<br>予定価格</th><th>差</th><th>当社の見込み<br>最低制限</th><th>公表<br>最低制限</th><th>最低制限の差（円）</th></tr></thead><tbody>
+<tr><td class="d">2026.12.02</td><td>熊谷市</td><td class="nm">御正新田地内配水管改良工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">16,140,000</td><td class="n">16,660,000</td><td class="n ng">-3.12%</td><td class="n">14,535,000</td><td class="n">14,995,000</td><td class="n">-460,000</td></tr>
+<tr><td class="d">2026.11.27</td><td>さいたま市</td><td class="nm">拡第５３２５号配水支管布設工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">17,380,000</td><td class="n">17,510,000</td><td class="n ok">-0.74%</td><td class="n">15,585,000</td><td class="n">15,702,000</td><td class="n">-117,000</td></tr>
+<tr><td class="d">2026.11.27</td><td>川越市</td><td class="nm">配水補助管改良工事（大字藤間）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">10,930,000</td><td class="n">10,540,000</td><td class="n ng">+3.70%</td><td class="n">9,775,000</td><td class="n">9,461,000</td><td class="n">+314,000</td></tr>
+<tr><td class="d">2026.11.26</td><td>和光市</td><td class="nm">市道431号線配水管布設替え工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">20,400,000</td><td class="n">31,500,000</td><td class="n ng">-35.24%</td><td class="n">18,319,000</td><td class="n">28,421,572</td><td class="n">-10,102,572</td></tr>
+<tr><td class="d">2026.11.13</td><td>さいたま市</td><td class="nm">拡第５３２４号配水支管布設工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">13,910,000</td><td class="n">13,890,000</td><td class="n ok">+0.14%</td><td class="n">12,466,000</td><td class="n">12,449,000</td><td class="n">+17,000</td></tr>
+<tr><td class="d">2026.11.13</td><td>さいたま市</td><td class="nm">拡第５３２７号配水支管布設工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">12,370,000</td><td class="n">12,340,000</td><td class="n ok">+0.24%</td><td class="n">11,106,000</td><td class="n">11,078,000</td><td class="n">+28,000</td></tr>
+<tr><td class="d">2026.11.13</td><td>さいたま市</td><td class="nm">拡第５３２８号配水支管布設工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">12,330,000</td><td class="n">13,070,000</td><td class="n ng">-5.66%</td><td class="n">11,079,000</td><td class="n">11,749,000</td><td class="n">-670,000</td></tr>
+<tr><td class="d">2026.11.13</td><td>さいたま市</td><td class="nm">拡第５３２９号配水支管布設工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">16,500,000</td><td class="n">16,510,000</td><td class="n ok">-0.06%</td><td class="n">14,800,000</td><td class="n">14,807,000</td><td class="n">-7,000</td></tr>
+<tr><td class="d">2026.11.13</td><td>さいたま市</td><td class="nm">拡第５３３２号配水支管布設工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">11,390,000</td><td class="n">11,390,000</td><td class="n ok">+0.00%</td><td class="n">10,196,000</td><td class="n">10,196,000</td><td class="n">+0</td></tr>
+<tr><td class="d">2026.11.13</td><td>さいたま市</td><td class="nm">拡第５３３３号配水支管布設工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">18,450,000</td><td class="n">18,470,000</td><td class="n ok">-0.11%</td><td class="n">16,559,000</td><td class="n">16,579,000</td><td class="n">-20,000</td></tr>
+<tr><td class="d">2026.11.13</td><td>さいたま市</td><td class="nm">拡第５３３４号配水支管布設工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">9,040,000</td><td class="n">9,040,000</td><td class="n ok">+0.00%</td><td class="n">8,089,000</td><td class="n">8,090,000</td><td class="n">-1,000</td></tr>
+<tr><td class="d">2026.11.13</td><td>さいたま市</td><td class="nm">拡第５３３５号配水支管布設工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">6,400,000</td><td class="n">6,360,000</td><td class="n ok">+0.63%</td><td class="n">5,710,000</td><td class="n">5,675,000</td><td class="n">+35,000</td></tr>
+<tr><td class="d">2026.11.13</td><td>さいたま市</td><td class="nm">拡第５３３７号配水支管布設工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">11,390,000</td><td class="n">11,330,000</td><td class="n ok">+0.53%</td><td class="n">10,190,000</td><td class="n">10,135,000</td><td class="n">+55,000</td></tr>
+<tr><td class="d">2026.11.13</td><td>さいたま市</td><td class="nm">拡第５３４２号配水支管布設工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">36,260,000</td><td class="n">36,050,000</td><td class="n ok">+0.58%</td><td class="n">32,668,000</td><td class="n">32,479,000</td><td class="n">+189,000</td></tr>
+<tr><td class="d">2026.11.13</td><td>さいたま市</td><td class="nm">拡第５３４３号配水支管布設工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">16,100,000</td><td class="n">16,160,000</td><td class="n ok">-0.37%</td><td class="n">14,475,000</td><td class="n">14,527,000</td><td class="n">-52,000</td></tr>
+<tr><td class="d">2026.11.13</td><td>さいたま市</td><td class="nm">拡第５３４４号配水支管布設工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">30,700,000</td><td class="n">30,710,000</td><td class="n ok">-0.03%</td><td class="n">27,652,000</td><td class="n">27,661,000</td><td class="n">-9,000</td></tr>
+<tr><td class="d">2026.11.13</td><td>さいたま市</td><td class="nm">拡第５３４５号配水支管布設工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">9,660,000</td><td class="n">9,710,000</td><td class="n ok">-0.51%</td><td class="n">8,656,000</td><td class="n">8,700,000</td><td class="n">-44,000</td></tr>
+<tr><td class="d">2026.11.13</td><td>さいたま市</td><td class="nm">（参加拡大）拡第５３２６号配水支管布設工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">8,380,000</td><td class="n">8,350,000</td><td class="n ok">+0.36%</td><td class="n">7,498,000</td><td class="n">7,470,000</td><td class="n">+28,000</td></tr>
+<tr><td class="d">2026.11.12</td><td>埼玉県</td><td class="nm">橋りょう修繕工事（正喜橋補修工）４５５</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">101,753,000</td><td class="n">103,894,000</td><td class="n ng">-2.06%</td><td class="n">91,321,000</td><td class="n">93,263,000</td><td class="n">-1,942,000</td></tr>
+<tr><td class="d">2026.11.12</td><td>埼玉県</td><td class="nm">総地加）舗装指定修繕工事（下新郷工区）（Ｎｏ．２１８）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">36,857,000</td><td class="n">36,581,000</td><td class="n ok">+0.75%</td><td class="n">33,060,000</td><td class="n">32,810,000</td><td class="n">+250,000</td></tr>
+<tr><td class="d">2026.11.12</td><td>埼玉県</td><td class="nm">総地加）舗装指定修繕工事（志多見工区）（Ｎｏ．２１７）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">38,340,000</td><td class="n">38,136,000</td><td class="n ok">+0.53%</td><td class="n">34,385,000</td><td class="n">34,201,000</td><td class="n">+184,000</td></tr>
+<tr><td class="d">2026.11.12</td><td>日高市</td><td class="nm">日高市水道事業配水管布設工事 （Ｒ８－第３工区）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">42,090,000</td><td class="n">43,370,000</td><td class="n ng">-2.95%</td><td class="n">39,385,000</td><td class="n">39,239,000</td><td class="n">+146,000</td></tr>
+<tr><td class="d">2026.11.11</td><td>本庄市</td><td class="nm">上水道配水管布設替26-5号工事（銀座工区）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">30,460,000</td><td class="n">33,940,000</td><td class="n ng">-10.25%</td><td class="n">27,509,000</td><td class="n">30,595,000</td><td class="n">-3,086,000</td></tr>
+<tr><td class="d">2026.11.11</td><td>本庄市</td><td class="nm">上水道配水管布設替26-6号工事（児玉町宮内工区）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">29,350,000</td><td class="n">31,480,000</td><td class="n ng">-6.77%</td><td class="n">26,501,000</td><td class="n">28,392,000</td><td class="n">-1,891,000</td></tr>
+<tr><td class="d">2026.11.11</td><td>本庄市</td><td class="nm">上水道配水管布設替26-9号工事（伊勢崎市境島村工区）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">15,950,000</td><td class="n">17,200,000</td><td class="n ng">-7.27%</td><td class="n">14,359,000</td><td class="n">15,440,000</td><td class="n">-1,081,000</td></tr>
+<tr><td class="d">2026.11.10</td><td>埼玉県</td><td class="nm">砂防施設事業工事（金崎工区Ｗ－８集水井設置工その２）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">105,319,000</td><td class="n">105,518,000</td><td class="n ok">-0.19%</td><td class="n">95,545,000</td><td class="n">95,728,000</td><td class="n">-183,000</td></tr>
+<tr><td class="d">2026.11.10</td><td>埼玉県</td><td class="nm">道安（２５４外（鶴馬）大型標識更新工）</td><td><span class="sw">Gaia Cloud</span></td><td class="n">79,306,000</td><td class="n">78,670,000</td><td class="n ok">+0.81%</td><td class="n">71,760,000</td><td class="n">71,406,000</td><td class="n">+354,000</td></tr>
+<tr><td class="d">2026.11.10</td><td>埼玉県</td><td class="nm">道安（４０７外（根岸）大型標識更新工）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">85,831,000</td><td class="n">84,400,000</td><td class="n mid">+1.70%</td><td class="n">77,699,000</td><td class="n">76,632,000</td><td class="n">+1,067,000</td></tr>
+<tr><td class="d">2026.11.09</td><td>深谷市</td><td class="nm">深谷市水道事業 配水管布設替工事（更新8-11工区）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">36,860,000</td><td class="n">36,850,000</td><td class="n ok">+0.03%</td><td class="n">33,292,000</td><td class="n">33,282,000</td><td class="n">+10,000</td></tr>
+<tr><td class="d">2026.11.09</td><td>深谷市</td><td class="nm">深谷市水道事業 配水管布設替工事（更新8-13工区）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">29,190,000</td><td class="n">29,280,000</td><td class="n ok">-0.31%</td><td class="n">26,300,000</td><td class="n">26,383,000</td><td class="n">-83,000</td></tr>
+<tr><td class="d">2026.11.09</td><td>深谷市</td><td class="nm">深谷市水道事業 配水管布設替工事（更新8-1工区）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">86,650,000</td><td class="n">86,730,000</td><td class="n ok">-0.09%</td><td class="n">78,773,000</td><td class="n">78,843,000</td><td class="n">-70,000</td></tr>
+<tr><td class="d">2026.11.09</td><td>深谷市</td><td class="nm">深谷市水道事業 配水管布設替工事（更新8-5工区）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">33,700,000</td><td class="n">33,700,000</td><td class="n ok">+0.00%</td><td class="n">30,408,000</td><td class="n">30,407,000</td><td class="n">+1,000</td></tr>
+<tr><td class="d">2026.11.06</td><td>吉川市</td><td class="nm">市道１－３０５号線外配水管布設工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">27,040,000</td><td class="n">30,960,000</td><td class="n ng">-12.66%</td><td class="n">24,316,000</td><td class="n">27,920,000</td><td class="n">-3,604,000</td></tr>
+<tr><td class="d">2026.11.06</td><td>埼玉県</td><td class="nm">河川改修（水辺）工事（忍川護岸修繕工）６５５</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">76,690,000</td><td class="n">86,782,000</td><td class="n ng">-11.63%</td><td class="n">69,385,000</td><td class="n">78,603,000</td><td class="n">-9,218,000</td></tr>
+<tr><td class="d">2026.11.06</td><td>埼玉県</td><td class="nm">河川改修（水辺）工事（法肩保護工その３）７１４</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">43,476,000</td><td class="n">43,306,000</td><td class="n ok">+0.39%</td><td class="n">39,193,000</td><td class="n">39,042,000</td><td class="n">+151,000</td></tr>
+<tr><td class="d">2026.11.06</td><td>埼玉県</td><td class="nm">総合交付金（改築）工事（加須幸手線・道路改良工その４）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">129,795,000</td><td class="n">128,700,000</td><td class="n ok">+0.85%</td><td class="n">117,669,000</td><td class="n">116,670,000</td><td class="n">+999,000</td></tr>
+<tr><td class="d">2026.11.05</td><td>埼玉県</td><td class="nm">災害防除工事（吉田太田部２工区）０５７</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">31,322,000</td><td class="n">29,556,000</td><td class="n ng">+5.98%</td><td class="n">28,116,000</td><td class="n">26,517,000</td><td class="n">+1,599,000</td></tr>
+<tr><td class="d">2026.11.05</td><td>埼玉県</td><td class="nm">緊急浚渫推進工事（女堀川伐採工）６９７</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">9,582,000</td><td class="n">9,576,000</td><td class="n ok">+0.06%</td><td class="n">8,573,000</td><td class="n">8,567,000</td><td class="n">+6,000</td></tr>
+<tr><td class="d">2026.11.05</td><td>埼玉県</td><td class="nm">総土除）道路改築工事（長尾根バイパスアクセス道路部橋梁工）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">174,015,000</td><td class="n">179,509,000</td><td class="n ng">-3.06%</td><td class="n">158,933,000</td><td class="n">163,996,000</td><td class="n">-5,063,000</td></tr>
+<tr><td class="d">2026.11.05</td><td>埼玉県</td><td class="nm">６０１９橋りょう修繕工事（大口橋・大口橋側道橋補修工）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">24,107,000</td><td class="n">24,317,000</td><td class="n ok">-0.86%</td><td class="n">21,316,000</td><td class="n">21,512,000</td><td class="n">-196,000</td></tr>
+<tr><td class="d">2026.11.05</td><td>熊谷市</td><td class="nm">石原三丁目地内配水管改良工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">20,650,000</td><td class="n">20,530,000</td><td class="n ok">+0.58%</td><td class="n">18,539,000</td><td class="n">18,427,000</td><td class="n">+112,000</td></tr>
+<tr><td class="d">2026.11.04</td><td>伊奈町</td><td class="nm">令和８年度 本町地内配水管布設替工事 第２工区</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">51,250,000</td><td class="n">37,750,000</td><td class="n ng">+35.76%</td><td class="n">46,411,000</td><td class="n">—</td><td class="n">—</td></tr>
+<tr><td class="d">2026.11.04</td><td>和光市</td><td class="nm">国道254号配水管布設替え工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">85,090,000</td><td class="n">92,590,000</td><td class="n ng">-8.10%</td><td class="n">77,301,000</td><td class="n">84,290,584</td><td class="n">-6,989,584</td></tr>
+<tr><td class="d">2026.11.04</td><td>埼玉県</td><td class="nm">総地加）川の再生推進工事（小川工区その２）（槻川掘削工Ｒ８その３）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">69,430,000</td><td class="n">70,500,000</td><td class="n mid">-1.52%</td><td class="n">63,323,000</td><td class="n">64,296,000</td><td class="n">-973,000</td></tr>
+<tr><td class="d">2026.11.04</td><td>草加市</td><td class="nm">改良事業第8-17号 配水管布設工事※一抜けＣ・週休２日制モデル工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">8,520,000</td><td class="n">8,710,000</td><td class="n ng">-2.18%</td><td class="n">7,645,000</td><td class="n">7,817,000</td><td class="n">-172,000</td></tr>
+<tr><td class="d">2026.11.02</td><td>久喜市</td><td class="nm">主要地方道川越栗橋線（上清久交差点）配水管布設替工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">21,770,000</td><td class="n">24,490,000</td><td class="n ng">-11.11%</td><td class="n">19,799,000</td><td class="n">22,037,000</td><td class="n">-2,238,000</td></tr>
+<tr><td class="d">2026.11.02</td><td>入間市</td><td class="nm">入間市駅北口土地区画整理地内配水管布設工事（R8-1）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">33,900,000</td><td class="n">34,020,000</td><td class="n ok">-0.35%</td><td class="n">30,652,000</td><td class="n">30,767,000</td><td class="n">-115,000</td></tr>
+<tr><td class="d">2026.11.02</td><td>埼玉県</td><td class="nm">総地加）河改（水辺）（南小畔川護岸修繕工）１</td><td><span class="sw">ATLUS NEXT</span><span class="sw">頂</span></td><td class="n">47,603,000</td><td class="n">51,790,000</td><td class="n ng">-8.08%</td><td class="n">43,067,000</td><td class="n">46,869,000</td><td class="n">-3,802,000</td></tr>
+<tr><td class="d">2026.11.02</td><td>埼玉県</td><td class="nm">道安（４６３ＢＰ（上新井）防護柵更新工）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">14,204,000</td><td class="n">14,197,000</td><td class="n ok">+0.05%</td><td class="n">12,576,000</td><td class="n">12,570,000</td><td class="n">+6,000</td></tr>
+<tr><td class="d">2026.11.02</td><td>埼玉県</td><td class="nm">緊急浚渫推進（河川）工事（入間川堆積土砂掘削工）</td><td><span class="sw">ATLUS NEXT</span><span class="sw">Gaia Cloud</span><span class="sw">頂</span></td><td class="n">37,027,000</td><td class="n">36,891,000</td><td class="n ok">+0.37%</td><td class="n">33,754,000</td><td class="n">33,624,000</td><td class="n">+130,000</td></tr>
+<tr><td class="d">2026.11.02</td><td>小川町</td><td class="nm">小川公共下水道１－１分区２６－１工区舗装復旧工事</td><td><span class="sw">ATLUS NEXT</span><span class="sw">頂</span></td><td class="n">9,521,000</td><td class="n">9,465,000</td><td class="n ok">+0.59%</td><td class="n">8,467,000</td><td class="n">8,418,000</td><td class="n">+49,000</td></tr>
+<tr><td class="d">2026.10.30</td><td>埼玉県</td><td class="nm">総土除）橋りょう整備工事（門樋橋・仮橋下部工）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">164,238,000</td><td class="n">172,703,000</td><td class="n ng">-4.90%</td><td class="n">149,116,000</td><td class="n">156,515,000</td><td class="n">-7,399,000</td></tr>
+<tr><td class="d">2026.10.30</td><td>埼玉県</td><td class="nm">総土除）社資（河川）工事（スロープ整備工その２）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">163,618,000</td><td class="n">170,873,000</td><td class="n ng">-4.25%</td><td class="n">148,358,000</td><td class="n">154,989,000</td><td class="n">-6,631,000</td></tr>
+<tr><td class="d">2026.10.30</td><td>埼玉県</td><td class="nm">６６１０電線地中化（道路）整備工事（西川口工区その１）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">92,271,000</td><td class="n">92,791,000</td><td class="n ok">-0.56%</td><td class="n">83,062,000</td><td class="n">83,578,000</td><td class="n">-516,000</td></tr>
+<tr><td class="d">2026.10.30</td><td>杉戸町</td><td class="nm">東口通り線整備に伴う配水管移設工事（その４）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">39,160,000</td><td class="n">50,190,000</td><td class="n ng">-21.98%</td><td class="n">35,705,000</td><td class="n">45,549,000</td><td class="n">-9,844,000</td></tr>
+<tr><td class="d">2026.10.30</td><td>狭山市</td><td class="nm">市道Ｃ第２６２号線外１線配給水管改良工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">19,650,000</td><td class="n">21,750,000</td><td class="n ng">-9.66%</td><td class="n">17,724,000</td><td class="n">19,604,000</td><td class="n">-1,880,000</td></tr>
+<tr><td class="d">2026.10.29</td><td>埼玉県</td><td class="nm">橋りょう修繕工事（東通り跨線橋・共栄橋補修工）００４</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">81,143,000</td><td class="n">81,570,000</td><td class="n ok">-0.52%</td><td class="n">72,629,000</td><td class="n">73,020,000</td><td class="n">-391,000</td></tr>
+<tr><td class="d">2026.10.29</td><td>埼玉県</td><td class="nm">橋りょう架換工事（栗崎大橋迂回路工）６１６</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">95,411,000</td><td class="n">95,215,000</td><td class="n ok">+0.21%</td><td class="n">86,238,000</td><td class="n">86,060,000</td><td class="n">+178,000</td></tr>
+<tr><td class="d">2026.10.29</td><td>埼玉県</td><td class="nm">社資（改築）工事（（仮称）新二枚橋下部工その１）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">108,052,000</td><td class="n">109,373,000</td><td class="n mid">-1.21%</td><td class="n">98,201,000</td><td class="n">99,339,000</td><td class="n">-1,138,000</td></tr>
+<tr><td class="d">2026.10.29</td><td>埼玉県</td><td class="nm">社資（改築）工事（（仮称）新二枚橋下部工その２）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">119,783,000</td><td class="n">121,046,000</td><td class="n mid">-1.04%</td><td class="n">108,492,000</td><td class="n">109,579,000</td><td class="n">-1,087,000</td></tr>
+<tr><td class="d">2026.10.29</td><td>埼玉県</td><td class="nm">総土除）６０３２橋りょう修繕工事（相生陸橋橋面修繕工その３）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">114,890,000</td><td class="n">114,278,000</td><td class="n ok">+0.54%</td><td class="n">103,234,000</td><td class="n">102,679,000</td><td class="n">+555,000</td></tr>
+<tr><td class="d">2026.10.29</td><td>埼玉県</td><td class="nm">総地加）緊急浚渫推進工事（中手子林調節池・浚渫工その３）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">14,875,000</td><td class="n">16,148,000</td><td class="n ng">-7.88%</td><td class="n">13,685,000</td><td class="n">14,856,000</td><td class="n">-1,171,000</td></tr>
+<tr><td class="d">2026.10.29</td><td>埼玉県</td><td class="nm">道路環境整備工事（側溝整備工）真名板工区</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">12,813,000</td><td class="n">12,711,000</td><td class="n ok">+0.80%</td><td class="n">11,414,000</td><td class="n">11,322,000</td><td class="n">+92,000</td></tr>
+<tr><td class="d">2026.10.29</td><td>本庄市</td><td class="nm">上水道配水管布設替２６－７号工事（柏工区）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">24,600,000</td><td class="n">25,550,000</td><td class="n ng">-3.72%</td><td class="n">22,164,000</td><td class="n">23,004,000</td><td class="n">-840,000</td></tr>
+<tr><td class="d">2026.10.27</td><td>和光市</td><td class="nm">市道2108号線配水管布設替え工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">36,310,000</td><td class="n">41,800,000</td><td class="n ng">-13.13%</td><td class="n">32,774,000</td><td class="n">37,840,979</td><td class="n">-5,066,979</td></tr>
+<tr><td class="d">2026.10.27</td><td>和光市</td><td class="nm">市道２２６号線配水管布設替え工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">30,070,000</td><td class="n">36,900,000</td><td class="n ng">-18.51%</td><td class="n">27,133,000</td><td class="n">33,350,520</td><td class="n">-6,217,520</td></tr>
+<tr><td class="d">2026.10.27</td><td>埼玉県</td><td class="nm">総地加）社資（改築）工事（西吉見側道舗装工）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">35,211,000</td><td class="n">34,878,000</td><td class="n ok">+0.95%</td><td class="n">31,783,000</td><td class="n">31,483,000</td><td class="n">+300,000</td></tr>
+<tr><td class="d">2026.10.27</td><td>埼玉県</td><td class="nm">道路安全施設工事（大型道路標識更新工その１）</td><td><span class="sw">頂</span></td><td class="n">35,707,000</td><td class="n">31,636,000</td><td class="n ng">+12.87%</td><td class="n">31,935,000</td><td class="n">28,410,000</td><td class="n">+3,525,000</td></tr>
+<tr><td class="d">2026.10.27</td><td>埼玉県</td><td class="nm">道路安全施設工事（大型道路標識更新工その２）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">30,830,000</td><td class="n">29,243,000</td><td class="n ng">+5.43%</td><td class="n">27,537,000</td><td class="n">26,166,000</td><td class="n">+1,371,000</td></tr>
+<tr><td class="d">2026.10.27</td><td>埼玉県</td><td class="nm">道路安全施設工事（大型道路標識更新工その３）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">33,041,000</td><td class="n">30,070,000</td><td class="n ng">+9.88%</td><td class="n">29,531,000</td><td class="n">26,965,000</td><td class="n">+2,566,000</td></tr>
+<tr><td class="d">2026.10.27</td><td>埼玉県</td><td class="nm">道路安全施設工事（大型道路標識更新工その４）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">45,603,000</td><td class="n">41,143,000</td><td class="n ng">+10.84%</td><td class="n">40,873,000</td><td class="n">37,001,000</td><td class="n">+3,872,000</td></tr>
+<tr><td class="d">2026.10.27</td><td>埼玉県</td><td class="nm">橋りょう修繕工事（久月上橋耐震補強工）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">30,216,000</td><td class="n">30,268,000</td><td class="n ok">-0.17%</td><td class="n">26,759,000</td><td class="n">26,805,000</td><td class="n">-46,000</td></tr>
+<tr><td class="d">2026.10.27</td><td>東松山市</td><td class="nm">Ｒ８市道第００７０号線（古凍）舗装修繕工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">21,288,000</td><td class="n">21,087,000</td><td class="n ok">+0.95%</td><td class="n">19,002,000</td><td class="n">18,821,000</td><td class="n">+181,000</td></tr>
+<tr><td class="d">2026.10.26</td><td>埼玉県</td><td class="nm">河改（水辺）（法肩保護工）５</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">28,745,000</td><td class="n">28,663,000</td><td class="n ok">+0.29%</td><td class="n">25,900,000</td><td class="n">25,831,000</td><td class="n">+69,000</td></tr>
+<tr><td class="d">2026.10.26</td><td>埼玉県</td><td class="nm">河改（水辺）（法肩保護工）６</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">26,698,000</td><td class="n">26,664,000</td><td class="n ok">+0.13%</td><td class="n">24,043,000</td><td class="n">24,012,000</td><td class="n">+31,000</td></tr>
+<tr><td class="d">2026.10.26</td><td>埼玉県</td><td class="nm">舗装道・道改（２５４外（水子）舗装修繕ほか）</td><td><span class="sw">ATLUS NEXT</span><span class="sw">頂</span></td><td class="n">20,228,000</td><td class="n">20,222,000</td><td class="n ok">+0.03%</td><td class="n">18,103,000</td><td class="n">18,098,000</td><td class="n">+5,000</td></tr>
+<tr><td class="d">2026.10.26</td><td>埼玉県</td><td class="nm">河川改修（水辺）工事（霞川護岸修繕工）</td><td><span class="sw">頂</span></td><td class="n">35,310,000</td><td class="n">39,000,000</td><td class="n ng">-9.46%</td><td class="n">31,717,000</td><td class="n">35,041,000</td><td class="n">-3,324,000</td></tr>
+<tr><td class="d">2026.10.26</td><td>埼玉県</td><td class="nm">緊急浚渫推進（河川）工事（越辺川堆積土砂掘削工）</td><td><span class="sw">ATLUS NEXT</span></td><td class="n">16,289,000</td><td class="n">16,239,000</td><td class="n ok">+0.31%</td><td class="n">14,546,000</td><td class="n">14,501,000</td><td class="n">+45,000</td></tr>
+<tr><td class="d">2026.10.23</td><td>ふじみ野市</td><td class="nm">配水管布設替工事（Ｒ８－６工区）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">5,590,000</td><td class="n">6,930,000</td><td class="n ng">-19.34%</td><td class="n">—</td><td class="n">6,243,000</td><td class="n">—</td></tr>
+<tr><td class="d">2026.10.23</td><td>ふじみ野市</td><td class="nm">配水管接続工事（Ｒ８）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">16,430,000</td><td class="n">21,890,000</td><td class="n ng">-24.94%</td><td class="n">—</td><td class="n">19,725,000</td><td class="n">—</td></tr>
+<tr><td class="d">2026.10.23</td><td>埼玉県</td><td class="nm">緊急浚渫推進工事（中川・樹木伐採工）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">17,885,000</td><td class="n">17,885,000</td><td class="n ok">+0.00%</td><td class="n">16,174,000</td><td class="n">16,174,000</td><td class="n">+0</td></tr>
+<tr><td class="d">2026.10.23</td><td>埼玉県</td><td class="nm">緊急浚渫推進工事（備前前堀川・樹木伐採工）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">10,124,000</td><td class="n">10,124,000</td><td class="n ok">+0.00%</td><td class="n">9,172,000</td><td class="n">9,172,000</td><td class="n">+0</td></tr>
+<tr><td class="d">2026.10.23</td><td>埼玉県</td><td class="nm">緊急浚渫推進工事（備前堀川・樹木伐採工）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">9,848,000</td><td class="n">9,848,000</td><td class="n ok">+0.00%</td><td class="n">8,897,000</td><td class="n">8,897,000</td><td class="n">+0</td></tr>
+<tr><td class="d">2026.10.23</td><td>埼玉県</td><td class="nm">６３１７道安（区画線更新工上内間木外工区）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">19,133,000</td><td class="n">19,133,000</td><td class="n ok">+0.00%</td><td class="n">17,017,000</td><td class="n">17,017,000</td><td class="n">+0</td></tr>
+<tr><td class="d">2026.10.23</td><td>埼玉県</td><td class="nm">６４１８緊急浚渫推進工事（鴨川樹木伐採工その４）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">7,071,000</td><td class="n">7,071,000</td><td class="n ok">+0.00%</td><td class="n">6,313,000</td><td class="n">6,313,000</td><td class="n">+0</td></tr>
+<tr><td class="d">2026.10.22</td><td>埼玉県</td><td class="nm">総地加）緊急浚渫（東川地下河川堆積土砂撤去）２</td><td><span class="sw">ATLUS NEXT</span></td><td class="n">70,749,000</td><td class="n">69,834,000</td><td class="n mid">+1.31%</td><td class="n">64,387,000</td><td class="n">63,500,000</td><td class="n">+887,000</td></tr>
+<tr><td class="d">2026.10.22</td><td>埼玉県</td><td class="nm">総土除）砂防施設（補助）工事（上の山集水ボーリング工Ｒ８）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">128,069,000</td><td class="n">128,372,000</td><td class="n ok">-0.24%</td><td class="n">116,355,000</td><td class="n">116,636,000</td><td class="n">-281,000</td></tr>
+<tr><td class="d">2026.10.22</td><td>埼玉県</td><td class="nm">道路安全施設工事（大型標識修繕工その３）７５７</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">19,891,000</td><td class="n">18,454,000</td><td class="n ng">+7.79%</td><td class="n">17,709,000</td><td class="n">16,482,000</td><td class="n">+1,227,000</td></tr>
+<tr><td class="d">2026.10.22</td><td>埼玉県</td><td class="nm">道路安全施設工事（大型標識修繕工その４）７５９</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">20,883,000</td><td class="n">20,486,000</td><td class="n mid">+1.94%</td><td class="n">18,605,000</td><td class="n">18,297,000</td><td class="n">+308,000</td></tr>
+<tr><td class="d">2026.10.22</td><td>埼玉県</td><td class="nm">砂防維持修繕工事（枌木川護岸修繕工その３）６９３</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">39,715,000</td><td class="n">40,557,000</td><td class="n ng">-2.08%</td><td class="n">35,690,000</td><td class="n">36,453,000</td><td class="n">-763,000</td></tr>
+<tr><td class="d">2026.10.22</td><td>埼玉県</td><td class="nm">６０４６橋りょう修繕工事（宝珠花橋側道橋補修工）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">26,360,000</td><td class="n">26,408,000</td><td class="n ok">-0.18%</td><td class="n">23,457,000</td><td class="n">23,499,000</td><td class="n">-42,000</td></tr>
+<tr><td class="d">2026.10.22</td><td>羽生市</td><td class="nm">配水管布設工事（その３）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">7,800,000</td><td class="n">11,040,000</td><td class="n ng">-29.35%</td><td class="n">7,000,000</td><td class="n">9,908,000</td><td class="n">-2,908,000</td></tr>
+<tr><td class="d">2026.10.19</td><td>小川町</td><td class="nm">小川地内 大寺橋水管橋添架管更新工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">15,580,000</td><td class="n">15,930,000</td><td class="n ng">-2.20%</td><td class="n">14,041,000</td><td class="n">14,354,000</td><td class="n">-313,000</td></tr>
+</tbody></table></div>
+<p style="margin-top:10px;font-size:13.5px">金額は税抜き・円。差は（当社の見込み − 公表値）÷ 公表値。緑＝±1%以内、黄＝±2%以内、赤＝それより外れ。「最低制限」は工事によって調査基準価格です。</p>
+</section>
+
+<section class="chap" id="mikata"><h2><small>NOTE</small>この頁の見方</h2>
+<ul class="dot">
+<li>入札の前に記録した見込みを、開札のあとに発注者が公表した予定価格・最低制限価格（調査基準価格）と比べています。見込みは後から書き換えていません。</li>
+<li>開札のあとに計算し直した結果（答えを見てからの再計算）は、この数に入れていません。</li>
+<li>外れた工事は、原因を1件ずつ調べて当社の記録に残し、次の積算の決まりに直しています。</li>
+<li>「使った積算ソフト」は、入札前の作業の記録に「○○で確かめた・○○と一致」と書いてあるソフトです。開札のあとに原因を調べるために使った分は入れていません。1つの工事で、一部の単価だけをソフトで確かめた場合も含みます。</li>
+<li>当社が実際に入札した工事は、ごく一部です。ほとんどは積算の腕を確かめるための見込みです。</li>
+</ul>
+<div class="links"><a href="sekisan.html">積算技術研究室のご案内（登録無料）</a></div>
+</section>
+
+</div></main>
+
+<footer class="ft">
+  <div class="container">
+    <div class="row">
+      <div>
+        <a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff" fill-opacity=".1"/><path d="M20 7c4.6 6 7 10 7 13.3A7 7 0 0 1 13 20.3C13 17 15.4 13 20 7z" fill="#38a3d6"/><path d="M6 31h28" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg><span><b>株式会社新井設備工業</b><small>ARAI SETSUBI KOGYO CO., LTD.</small></span></a>
+        <address>〒355-0314 埼玉県比企郡小川町大字中爪47番地3<br>TEL 0493-72-5923 ／ FAX 0493-72-3391<br>営業時間 8:00〜18:00（日曜・祝日休み）</address>
+      </div>
+      <nav aria-label="サイトの案内">
+        <a href="index.html#services">事業内容</a><a href="index.html#works">施工事例</a><a href="index.html#public">公共工事の実績</a>
+        <a href="index.html#tech">積算・技術</a><a href="tech.html">技術のページ</a><a href="shikaku.html">資格取得支援</a>
+        <a href="index.html#movie">動画</a><a href="blog.html">社長ブログ</a><a href="index.html#recruit">採用</a>
+        <a href="index.html#company">会社概要</a><a href="index.html#faq">よくある質問</a><a href="index.html#contact">お問い合わせ</a>
+        <a href="jokaso.html">浄化槽工事</a><a href="suido.html">水道工事・水漏れ</a><a href="gesuido.html">下水道の接続</a>
+        <a href="sekisan.html">積算技術研究室</a><a class="now" href="kotae.html">答え合わせの成績</a><a href="policy.html">基本方針（反社・ハラスメント）</a>
+      </nav>
+    </div>
+    <p class="cp">© 2026 ARAI SETSUBI KOGYO CO., LTD.</p>
+  </div>
+</footer>
+</body>
+</html>
