@@ -179,6 +179,12 @@ table.k td.mid{color:#9a6a00;font-weight:700}
 table.k td.ng{color:#b42318;font-weight:700}
 table.s th{background:var(--sky)!important;color:var(--navy)!important}
 .sw{display:inline-block;font-size:11.5px;font-weight:700;color:var(--navy);background:var(--sky);border-radius:999px;padding:1px 9px;margin:1px 3px 1px 0;white-space:nowrap}
+.tw.wide{position:relative;left:50%;transform:translateX(-50%);width:min(1360px,calc(100vw - 32px))}
+.tw.wide table.k{font-size:13px}
+.tw.wide table.k td.nm{min-width:11em}
+.tw.wide table.k th,.tw.wide table.k td{padding:8px 8px}
+.swipe{display:none;font-size:13px;color:var(--navy);margin:10px 0 -4px}
+@media (max-width:1100px){.swipe{display:block}}
 </style>
 </head>
 <body>
@@ -225,7 +231,8 @@ table.s th{background:var(--sky)!important;color:var(--navy)!important}
 </section>
 
 <section class="chap" id="ichiran"><h2><small>RESULTS</small>工事ごとの結果（新しい順）</h2>
-<div class="tw"><table class="k"><thead><tr><th>開札日</th><th>発注者</th><th>工事名</th><th>使った積算ソフト</th><th>当社の見込み<br>予定価格</th><th>公表<br>予定価格</th><th>差</th><th>当社の見込み<br>最低制限</th><th>公表<br>最低制限</th><th>最低制限の差（円）</th></tr></thead><tbody>
+<p class="swipe">表は横に長いので、指（またはマウス）で左右にずらすと、右側の「最低制限」まで見られます。→</p>
+<div class="tw wide"><table class="k"><thead><tr><th>開札日</th><th>発注者</th><th>工事名</th><th>使った積算ソフト</th><th>当社の見込み<br>予定価格</th><th>公表<br>予定価格</th><th>差</th><th>当社の見込み<br>最低制限</th><th>公表<br>最低制限</th><th>最低制限の差（円）</th></tr></thead><tbody>
 <tr><td class="d">2026.12.02</td><td>熊谷市</td><td class="nm">御正新田地内配水管改良工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">16,140,000</td><td class="n">16,660,000</td><td class="n ng">-3.12%</td><td class="n">14,535,000</td><td class="n">14,995,000</td><td class="n">-460,000</td></tr>
 <tr><td class="d">2026.11.27</td><td>さいたま市</td><td class="nm">拡第５３２５号配水支管布設工事</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">17,380,000</td><td class="n">17,510,000</td><td class="n ok">-0.74%</td><td class="n">15,585,000</td><td class="n">15,702,000</td><td class="n">-117,000</td></tr>
 <tr><td class="d">2026.11.27</td><td>川越市</td><td class="nm">配水補助管改良工事（大字藤間）</td><td><span class="sw">当社の自動積算のみ</span></td><td class="n">10,930,000</td><td class="n">10,540,000</td><td class="n ng">+3.70%</td><td class="n">9,775,000</td><td class="n">9,461,000</td><td class="n">+314,000</td></tr>
