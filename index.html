@@ -1222,10 +1222,33 @@ vItems.forEach(function(b){b.addEventListener('click',function(){
   var p=mv.play();if(p&&p.catch)p.catch(function(){});
 })});
 
+// CMの入れ替え：2つのCMを1週間おきに表紙（1画面目の「CMを見る」・動画の欄の先頭）に出す
+// 週の替わり目は月曜0時（日本時間）。2026-12-14（月）からの週を0として、偶数の週＝新しいCM、奇数の週＝前のCM
+var CMS=[
+  {yt:'y0HcMpmDoto',title:'CM「暮らしの足元を、作り、守る。」',len:'65秒',poster:'img/cm_intelli_poster.jpg'},
+  {src:'arai_cm_v5.mp4',title:'CM「水を識り、まちを支える。」',len:'32秒',poster:'arai_cm_v2_poster.jpg'}
+];
+var cmWeek=Math.floor((Date.now()-Date.UTC(2026,11,13,15))/604800000);
+var cmNow=CMS[((cmWeek%CMS.length)+CMS.length)%CMS.length];
+
 // CMの窓（1画面目の「CMを見る」）
 var md=document.getElementById('cmModal'),cv=document.getElementById('cmVideo');
-function openCM(){md.classList.add('open');document.body.style.overflow='hidden';cv.innerHTML='';cv.appendChild(ytFrame(cv.dataset.yt,cv.dataset.title));ytLog(cv.dataset.title)}
+function openCM(){md.classList.add('open');document.body.style.overflow='hidden';cv.innerHTML='';
+  if(cmNow.yt){cv.appendChild(ytFrame(cmNow.yt,cmNow.title));ytLog(cmNow.title);return}
+  var v=document.createElement('video');v.controls=true;v.playsInline=true;v.poster=cmNow.poster;v.src=cmNow.src;cv.appendChild(v);
+  var p=v.play();if(p&&p.catch)p.catch(function(){})}
 function closeCM(){md.classList.remove('open');document.body.style.overflow='';cv.innerHTML=''}
+(function(){
+  md.setAttribute('aria-label',cmNow.title);
+  md.querySelector('.cap').textContent=cmNow.title+'（'+cmNow.len+'）';
+  document.querySelectorAll('[data-open="cm"] span').forEach(function(s){
+    s.textContent=cmNow.title+'を見る';var sm=document.createElement('small');sm.textContent=cmNow.len+'・音が出ます';s.appendChild(sm)});
+  if(cmNow.yt)return; // 書いてある形（新しいCMが先頭）のまま
+  // 動画の欄：前のCMを先頭にして選んだ形にし、表紙をその動画に替える
+  var first=null;vItems.forEach(function(b){if(b.dataset.src===cmNow.src)first=b});
+  if(first){first.parentNode.insertBefore(first,first.parentNode.firstElementChild);vItems.forEach(function(x){x.classList.toggle('on',x===first)})}
+  mvClear();mv.poster=cmNow.poster;mv.hidden=false;
+})();
 document.querySelectorAll('[data-open="cm"]').forEach(function(b){b.addEventListener('click',openCM)});
 md.addEventListener('click',function(e){if(e.target===md||e.target.classList.contains('x'))closeCM()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&md.classList.contains('open'))closeCM()});
