@@ -339,6 +339,9 @@ table.pw{width:100%;border-collapse:collapse;font-size:14px}
 .movie{display:grid;grid-template-columns:1.6fr 1fr;gap:40px;align-items:start}
 .player{position:relative;border-radius:var(--r);overflow:hidden;background:#000;box-shadow:0 20px 50px rgba(11,35,64,.2)}
 .player video{width:100%;aspect-ratio:16/9;display:block;background:#000}
+.player iframe,.modal iframe{width:100%;aspect-ratio:16/9;display:block;border:0;background:#000}
+.player .yt-cover{display:block;width:100%;aspect-ratio:16/9;border:0;padding:0;cursor:pointer;background:#000 center/cover no-repeat;position:relative}
+.player .yt-cover::after{content:"";position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:rgba(255,255,255,.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6l9 6-9 6z' fill='%231b6fc2'/%3E%3C/svg%3E") 56% 50%/36px no-repeat;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 .vlist{display:grid;gap:14px}
 .v-item{display:grid;grid-template-columns:150px 1fr;gap:16px;align-items:center;text-align:left;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:10px;cursor:pointer;font-family:inherit;color:var(--ink);transition:border-color .2s,box-shadow .2s}
 .v-item img{aspect-ratio:16/9;object-fit:cover;border-radius:4px;width:100%}
@@ -640,7 +643,7 @@ table.pw{width:100%;border-collapse:collapse;font-size:14px}
       <a class="btn btn-navy btn-tel" href="tel:0493725923"><span class="arw">☎</span><b>0493-72-5923</b></a>
       <a class="btn btn-line" href="#contact">無料見積を依頼する<span class="arw">→</span></a>
     </div>
-    <button class="cm-play" type="button" data-open="cm"><i></i><span>CM「水を識り、まちを支える。」を見る<small>32秒・音が出ます</small></span></button>
+    <button class="cm-play" type="button" data-open="cm"><i></i><span>CM「暮らしの足元を、作り、守る。」を見る<small>65秒・音が出ます</small></span></button>
   </div>
   <div class="creds">
     <div class="row">
@@ -659,6 +662,7 @@ table.pw{width:100%;border-collapse:collapse;font-size:14px}
     <ul>
       <!-- 固定のお知らせ（常にいちばん上に表示。class="pin" と CSS の order で、上に何を足しても先頭に出ます）。新しいお知らせはこの行の下に足す -->
       <li class="pin"><a href="policy.html"><time datetime="2026-11-22">2026.11.22</time><span><b class="pin-tag">重要</b>「反社会的勢力の排除およびハラスメント防止に関する基本方針」を掲載しています</span></a></li>
+      <li><a href="#movie"><time datetime="2026-12-17">2026.12.17</time><span>新しい会社CM「暮らしの足元を、作り、守る。」（65秒）を公開しました</span></a></li>
       <li><a href="touketsu_2026.mp4"><time datetime="2026-12-09">2026.12.09</time><span>動画「冬の水道、凍結に備えましょう」を公開しました（凍りやすい場所・防ぎ方・破裂したときの対応、小川町の指定工事店の一覧）</span></a></li>
       <!-- 【2027年4月まで非表示】資格支援関係のお知らせ（社長の指示 2026-12-09）。4月になったら下の行をコメントの外に戻す
       <li><a href="shikaku-kyusui.html"><time datetime="2026-11-18">2026.11.18</time><span>「国家資格取得支援プロジェクト」に給水装置工事主任技術者のオリジナル問題集（126問）を追加しました</span></a></li>
@@ -889,11 +893,12 @@ table.pw{width:100%;border-collapse:collapse;font-size:14px}
     <div class="ttl rv-up"><span class="en">MOVIE</span><h2>動画で見る新井設備工業</h2></div>
     <div class="movie rv-up">
       <div>
-        <div class="player"><video id="mv" controls playsinline preload="none" poster="arai_cm_v2_poster.jpg"><source src="arai_cm_v5.mp4" type="video/mp4"></video></div>
+        <div class="player"><button type="button" class="yt-cover" id="mvYt" data-yt="y0HcMpmDoto" data-title="CM「暮らしの足元を、作り、守る。」" aria-label="CM「暮らしの足元を、作り、守る。」を再生" style="background-image:url(img/cm_intelli_poster.jpg)"></button><video id="mv" controls playsinline preload="none" poster="arai_cm_v2_poster.jpg" hidden><source src="arai_cm_v5.mp4" type="video/mp4"></video></div>
         <p class="copy">地中に眠る一本の配管から、空を仰ぐ大型重機まで。埼玉・小川町から、暮らしを静かに支える現場の風景をご覧ください。</p>
       </div>
       <div class="vlist">
-        <button type="button" class="v-item on" data-src="arai_cm_v5.mp4" data-poster="arai_cm_v2_poster.jpg"><img src="arai_cm_v2_poster.jpg" alt=""><span><b>CM「水を識り、まちを支える。」</b><small>32秒</small></span></button>
+        <button type="button" class="v-item on" data-yt="y0HcMpmDoto" data-poster="img/cm_intelli_poster.jpg"><img src="img/cm_intelli_poster.jpg" alt=""><span><b>CM「暮らしの足元を、作り、守る。」</b><small>65秒・YouTube</small></span></button>
+        <button type="button" class="v-item" data-src="arai_cm_v5.mp4" data-poster="arai_cm_v2_poster.jpg"><img src="arai_cm_v2_poster.jpg" alt=""><span><b>CM「水を識り、まちを支える。」</b><small>32秒</small></span></button>
         <button type="button" class="v-item" data-src="touketsu_2026.mp4" data-poster="touketsu_2026_poster.jpg"><img src="touketsu_2026_poster.jpg" alt=""><span><b>冬の水道、凍結に備えましょう</b><small>約1分50秒・字幕</small></span></button>
       </div>
     </div>
@@ -1140,11 +1145,11 @@ table.pw{width:100%;border-collapse:collapse;font-size:14px}
 <div class="mbar"><a href="tel:0493725923">☎ 電話する</a><a class="m" href="#contact">見積りを頼む</a></div>
 <a class="totop" id="totop" href="#top" aria-label="ページの先頭へ">TOP</a>
 
-<div class="modal" id="cmModal" role="dialog" aria-modal="true" aria-label="CM「水を識り、まちを支える。」">
+<div class="modal" id="cmModal" role="dialog" aria-modal="true" aria-label="CM「暮らしの足元を、作り、守る。」">
   <div class="box">
     <button class="x" type="button" aria-label="閉じる">×</button>
-    <video id="cmVideo" controls playsinline preload="none" poster="arai_cm_v2_poster.jpg"><source src="arai_cm_v5.mp4" type="video/mp4"></video>
-    <p class="cap">CM「水を識り、まちを支える。」（32秒）</p>
+    <div id="cmVideo" data-yt="y0HcMpmDoto" data-title="CM「暮らしの足元を、作り、守る。」"></div>
+    <p class="cap">CM「暮らしの足元を、作り、守る。」（65秒）</p>
   </div>
 </div>
 
@@ -1199,17 +1204,25 @@ draw();
 })();
 
 // 動画：CMと会社紹介を切り替える
-var mv=document.getElementById('mv'),vItems=document.querySelectorAll('button.v-item');
+var mv=document.getElementById('mv'),vItems=document.querySelectorAll('button.v-item'),mvBox=mv.parentNode;
+function ytFrame(id,title){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1';f.title=title;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;return f}
+function ytLog(title){try{window.dataLayer=window.dataLayer||[];(function(){window.dataLayer.push(arguments);})('event','douga_cm_intelli',{video_title:title});}catch(e){}}
+function mvClear(){[].forEach.call(mvBox.querySelectorAll('iframe,.yt-cover'),function(n){n.parentNode.removeChild(n)})}
+function mvYt(id,title){mv.pause();mv.hidden=true;mvClear();mvBox.appendChild(ytFrame(id,title));ytLog(title)}
+var mvCover=document.getElementById('mvYt');
+if(mvCover)mvCover.addEventListener('click',function(){mvYt(mvCover.dataset.yt,mvCover.dataset.title)});
 vItems.forEach(function(b){b.addEventListener('click',function(){
   vItems.forEach(function(x){x.classList.toggle('on',x===b)});
+  if(b.dataset.yt){mvYt(b.dataset.yt,b.querySelector('b').textContent);return}
+  mvClear();mv.hidden=false;
   if(mv.currentSrc.indexOf(b.dataset.src)<0){mv.poster=b.dataset.poster;mv.src=b.dataset.src;}
   var p=mv.play();if(p&&p.catch)p.catch(function(){});
 })});
 
 // CMの窓（1画面目の「CMを見る」）
 var md=document.getElementById('cmModal'),cv=document.getElementById('cmVideo');
-function openCM(){md.classList.add('open');document.body.style.overflow='hidden';var p=cv.play();if(p&&p.catch)p.catch(function(){})}
-function closeCM(){md.classList.remove('open');document.body.style.overflow='';cv.pause()}
+function openCM(){md.classList.add('open');document.body.style.overflow='hidden';cv.innerHTML='';cv.appendChild(ytFrame(cv.dataset.yt,cv.dataset.title));ytLog(cv.dataset.title)}
+function closeCM(){md.classList.remove('open');document.body.style.overflow='';cv.innerHTML=''}
 document.querySelectorAll('[data-open="cm"]').forEach(function(b){b.addEventListener('click',openCM)});
 md.addEventListener('click',function(e){if(e.target===md||e.target.classList.contains('x'))closeCM()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&md.classList.contains('open'))closeCM()});
