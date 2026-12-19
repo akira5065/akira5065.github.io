@@ -118,6 +118,17 @@ dl.kind dt{font-weight:700;color:var(--navy)}
 
 .alert .bg{background:#fff;border-left:4px solid #b42318;padding:14px 18px;margin:0 0 18px;font-size:15.5px}
 .alert .bg b{display:block;color:#7a1a12;font-size:14px;letter-spacing:.06em;margin-bottom:2px}
+table.card td:last-child{min-width:10.5em}
+table.card td.nm{min-width:13em}
+@media (max-width:900px){
+table.card,table.card tbody,table.card tr,table.card td{display:block;width:100%}
+table.card thead{display:none}
+table.card tr{border:1px solid var(--line);border-radius:8px;margin:0 0 10px;padding:8px 12px;background:#fff !important}
+table.card td{border:none;padding:3px 0;text-align:left !important;white-space:normal !important;min-width:0 !important}
+table.card td::before{content:attr(data-label);display:inline-block;min-width:7.5em;margin-right:8px;font-size:12px;font-weight:700;color:var(--sub)}
+table.card td[data-label=""]::before{content:none}
+table.card td:first-child{font-size:15px;font-weight:700;border-bottom:1px solid var(--line);padding-bottom:5px;margin-bottom:3px}
+}
 </style><style>
 .lead{font-size:17px;margin-bottom:8px}
 .pic2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:22px 0 6px}
@@ -235,20 +246,20 @@ table.s th{background:var(--sky)!important;color:var(--navy)!important}
 </div>
 <p class="pre" style="margin-top:6px"><b>研究ノートの一覧</b>（差は予定価格との差。＋は当社が高め、−は低め。「開示前」は金額入りの設計書が開示される前に調べたもの）</p>
 <div style="overflow-x:auto;margin:6px 0 14px">
-<table class="k">
-<thead><tr><th>NOTE</th><th>発注者・工事の種類</th><th>見込み</th><th>公表の予定価格</th><th>当社の見込み</th><th>差</th><th>突き止めた原因</th><th>直すと</th></tr></thead>
+<table class="k card">
+<thead><tr><th>NOTE</th><th>発注者・工事の種類</th><th>公表の予定価格</th><th>当社の見込み</th><th>差</th><th>突き止めた原因</th><th>直すと</th></tr></thead>
 <tbody>
-<tr><td class="d"><a href="#itchi">06</a></td><td class="nm">さいたま市（水道）・埼玉県（川の樹木伐採・道路の白線）</td><td class="d">入札前</td><td class="n">6件（NOTE 06 の表）</td><td class="n ok">6件とも同じ</td><td class="n ok">0</td><td>―</td><td class="ok">予定・最低とも公表と同じ（5件）</td></tr>
-<tr><td class="d"><a href="#fukaya">04</a></td><td class="nm">深谷市（水道・配水管の入れ替え）</td><td class="d">入札前・開示前</td><td class="n">36,850,000円</td><td class="n">36,860,000円</td><td class="n">+0.03%</td><td>3つ</td><td class="ok">予定価格は同じ（最低制限は千円の差）</td></tr>
-<tr><td class="d"><a href="#fukaya813">11</a></td><td class="nm">深谷市（水道・別の工区）</td><td class="d">入札前・開示前</td><td class="n">29,280,000円</td><td class="n">29,190,000円</td><td class="n">−0.31%</td><td>差の約3分の2</td><td class="mid">差は0.17%に縮小（残りは調査中）</td></tr>
-<tr><td class="d"><a href="#norikata">05</a></td><td class="nm">埼玉県（河川・法肩の保護）</td><td class="d">入札前</td><td class="n">43,306,000円</td><td class="n">43,476,000円</td><td class="n">+0.39%</td><td>9つ</td><td class="ok">公表と同じ金額</td></tr>
-<tr><td class="d"><a href="#hokata6">07</a></td><td class="nm">埼玉県（河川・法肩の保護・別の工区）</td><td class="d">入札前</td><td class="n">26,664,000円</td><td class="n">26,698,000円</td><td class="n">+0.13%</td><td>4つ</td><td class="ok">公表と同じ金額</td></tr>
-<tr><td class="d"><a href="#uenoyama">08</a></td><td class="nm">埼玉県（砂防・集水ボーリング）</td><td class="d">入札前</td><td class="n">128,372,000円</td><td class="n">128,069,000円</td><td class="n">−0.24%</td><td>6つ</td><td class="ok">公表と同じ金額</td></tr>
-<tr><td class="d"><a href="#nishikawaguchi">09</a></td><td class="nm">埼玉県（電線地中化）</td><td class="d">入札前</td><td class="n">92,791,000円</td><td class="n">92,271,000円</td><td class="n">−0.56%</td><td>4つの区分</td><td class="ok">公表と同じ金額</td></tr>
-<tr><td class="d"><a href="#hyoushiki">10</a></td><td class="nm">埼玉県（大型道路標識の建て替え）</td><td class="d">入札前</td><td class="n">41,143,000円</td><td class="n">45,603,000円</td><td class="n ng">+10.84%</td><td>3つ</td><td class="ok">公表と同じ金額</td></tr>
-<tr><td class="d"><a href="#kyugetsu">02</a></td><td class="nm">埼玉県（橋の耐震補強）</td><td class="d">入札前</td><td class="n">30,268,000円</td><td class="n">30,216,000円</td><td class="n">−0.17%</td><td>8つ</td><td class="ok">全部突き止め（経費は1円まで同じ）</td></tr>
-<tr><td class="d"><a href="#kamekubo">03</a></td><td class="nm">埼玉県（道路改良）</td><td class="d">開札後の練習</td><td class="n">106,679,000円</td><td class="n">106,060,000円</td><td class="n">−0.58%</td><td>3つの区分</td><td class="ok">全部突き止め</td></tr>
-<tr><td class="d"><a href="#otsuka">01</a></td><td class="nm">小川町（下水道・推進と小型立坑）</td><td class="d">開札後の練習</td><td class="n">117,253,000円</td><td class="n">117,547,000円</td><td class="n">1%未満の高め</td><td>3つ</td><td class="ok">差は千円・2千円まで</td></tr>
+<tr><td class="d" data-label=""><a href="#itchi">06</a></td><td class="nm" data-label="発注者・工事の種類">さいたま市（水道）・埼玉県（川の樹木伐採・道路の白線）<br><small style="color:var(--sub);font-weight:400">入札前</small></td><td class="n" data-label="公表の予定価格">6件（NOTE 06 の表）</td><td class="n ok" data-label="当社の見込み">6件とも同じ</td><td class="n ok" data-label="差">0</td><td data-label="突き止めた原因">―</td><td class="ok" data-label="直すと">予定・最低とも公表と同じ（5件）</td></tr>
+<tr><td class="d" data-label=""><a href="#fukaya">04</a></td><td class="nm" data-label="発注者・工事の種類">深谷市（水道・配水管の入れ替え）<br><small style="color:var(--sub);font-weight:400">入札前・開示前</small></td><td class="n" data-label="公表の予定価格">36,850,000円</td><td class="n" data-label="当社の見込み">36,860,000円</td><td class="n" data-label="差">+0.03%</td><td data-label="突き止めた原因">3つ</td><td class="ok" data-label="直すと">予定価格は同じ（最低制限は千円の差）</td></tr>
+<tr><td class="d" data-label=""><a href="#fukaya813">11</a></td><td class="nm" data-label="発注者・工事の種類">深谷市（水道・別の工区）<br><small style="color:var(--sub);font-weight:400">入札前・開示前</small></td><td class="n" data-label="公表の予定価格">29,280,000円</td><td class="n" data-label="当社の見込み">29,190,000円</td><td class="n" data-label="差">−0.31%</td><td data-label="突き止めた原因">差の約3分の2</td><td class="mid" data-label="直すと">差は0.17%に縮小（残りは調査中）</td></tr>
+<tr><td class="d" data-label=""><a href="#norikata">05</a></td><td class="nm" data-label="発注者・工事の種類">埼玉県（河川・法肩の保護）<br><small style="color:var(--sub);font-weight:400">入札前</small></td><td class="n" data-label="公表の予定価格">43,306,000円</td><td class="n" data-label="当社の見込み">43,476,000円</td><td class="n" data-label="差">+0.39%</td><td data-label="突き止めた原因">9つ</td><td class="ok" data-label="直すと">公表と同じ金額</td></tr>
+<tr><td class="d" data-label=""><a href="#hokata6">07</a></td><td class="nm" data-label="発注者・工事の種類">埼玉県（河川・法肩の保護・別の工区）<br><small style="color:var(--sub);font-weight:400">入札前</small></td><td class="n" data-label="公表の予定価格">26,664,000円</td><td class="n" data-label="当社の見込み">26,698,000円</td><td class="n" data-label="差">+0.13%</td><td data-label="突き止めた原因">4つ</td><td class="ok" data-label="直すと">公表と同じ金額</td></tr>
+<tr><td class="d" data-label=""><a href="#uenoyama">08</a></td><td class="nm" data-label="発注者・工事の種類">埼玉県（砂防・集水ボーリング）<br><small style="color:var(--sub);font-weight:400">入札前</small></td><td class="n" data-label="公表の予定価格">128,372,000円</td><td class="n" data-label="当社の見込み">128,069,000円</td><td class="n" data-label="差">−0.24%</td><td data-label="突き止めた原因">6つ</td><td class="ok" data-label="直すと">公表と同じ金額</td></tr>
+<tr><td class="d" data-label=""><a href="#nishikawaguchi">09</a></td><td class="nm" data-label="発注者・工事の種類">埼玉県（電線地中化）<br><small style="color:var(--sub);font-weight:400">入札前</small></td><td class="n" data-label="公表の予定価格">92,791,000円</td><td class="n" data-label="当社の見込み">92,271,000円</td><td class="n" data-label="差">−0.56%</td><td data-label="突き止めた原因">4つの区分</td><td class="ok" data-label="直すと">公表と同じ金額</td></tr>
+<tr><td class="d" data-label=""><a href="#hyoushiki">10</a></td><td class="nm" data-label="発注者・工事の種類">埼玉県（大型道路標識の建て替え）<br><small style="color:var(--sub);font-weight:400">入札前</small></td><td class="n" data-label="公表の予定価格">41,143,000円</td><td class="n" data-label="当社の見込み">45,603,000円</td><td class="n ng" data-label="差">+10.84%</td><td data-label="突き止めた原因">3つ</td><td class="ok" data-label="直すと">公表と同じ金額</td></tr>
+<tr><td class="d" data-label=""><a href="#kyugetsu">02</a></td><td class="nm" data-label="発注者・工事の種類">埼玉県（橋の耐震補強）<br><small style="color:var(--sub);font-weight:400">入札前</small></td><td class="n" data-label="公表の予定価格">30,268,000円</td><td class="n" data-label="当社の見込み">30,216,000円</td><td class="n" data-label="差">−0.17%</td><td data-label="突き止めた原因">8つ</td><td class="ok" data-label="直すと">全部突き止め（経費は1円まで同じ）</td></tr>
+<tr><td class="d" data-label=""><a href="#kamekubo">03</a></td><td class="nm" data-label="発注者・工事の種類">埼玉県（道路改良）<br><small style="color:var(--sub);font-weight:400">開札後の練習</small></td><td class="n" data-label="公表の予定価格">106,679,000円</td><td class="n" data-label="当社の見込み">106,060,000円</td><td class="n" data-label="差">−0.58%</td><td data-label="突き止めた原因">3つの区分</td><td class="ok" data-label="直すと">全部突き止め</td></tr>
+<tr><td class="d" data-label=""><a href="#otsuka">01</a></td><td class="nm" data-label="発注者・工事の種類">小川町（下水道・推進と小型立坑）<br><small style="color:var(--sub);font-weight:400">開札後の練習</small></td><td class="n" data-label="公表の予定価格">117,253,000円</td><td class="n" data-label="当社の見込み">117,547,000円</td><td class="n" data-label="差">1%未満の高め</td><td data-label="突き止めた原因">3つ</td><td class="ok" data-label="直すと">差は千円・2千円まで</td></tr>
 </tbody>
 </table>
 </div>
@@ -264,14 +275,14 @@ table.s th{background:var(--sky)!important;color:var(--navy)!important}
 <section class="chap" id="itchi"><h2><small>NOTE 06 ・ 2026.12.19</small>入札の前に出した見込みが、公表の予定価格・最低制限価格と同じ金額になった工事</h2>
 <p class="lead">2026年10月〜11月に開札された工事のうち、入札の前に当社が出した見込みが、開札のあとに公表された<b>予定価格と最低制限価格の両方</b>と同じ金額になった工事が<b>5件</b>ありました。
 もう1件は、予定価格が同じで、最低制限価格が千円だけ違いました。</p>
-<div class="kin" style="overflow-x:auto;margin:4px 0 12px"><table class="k">
+<div class="kin" style="overflow-x:auto;margin:4px 0 12px"><table class="k card">
 <thead><tr><th>工事</th><th>公表の予定価格</th><th>当社の見込み</th><th>公表の最低制限価格</th><th>当社の見込み</th></tr></thead><tbody>
-<tr><td class="nm">さいたま市 拡第５３３２号配水支管布設工事</td><td class="n">11,390,000円</td><td class="n ok">11,390,000円</td><td class="n">10,196,000円</td><td class="n ok">10,196,000円</td></tr>
-<tr><td class="nm">さいたま市 拡第５３３４号配水支管布設工事</td><td class="n">9,040,000円</td><td class="n ok">9,040,000円</td><td class="n">8,090,000円</td><td class="n">8,089,000円（−1,000円）</td></tr>
-<tr><td class="nm">埼玉県 緊急浚渫推進工事（備前前堀川・樹木伐採工）</td><td class="n">10,124,000円</td><td class="n ok">10,124,000円</td><td class="n">9,172,000円</td><td class="n ok">9,172,000円</td></tr>
-<tr><td class="nm">埼玉県 緊急浚渫推進工事（備前堀川・樹木伐採工）</td><td class="n">9,848,000円</td><td class="n ok">9,848,000円</td><td class="n">8,897,000円</td><td class="n ok">8,897,000円</td></tr>
-<tr><td class="nm">埼玉県 ６３１７道安（区画線更新工上内間木外工区）</td><td class="n">19,133,000円</td><td class="n ok">19,133,000円</td><td class="n">17,017,000円</td><td class="n ok">17,017,000円</td></tr>
-<tr><td class="nm">埼玉県 ６４１８緊急浚渫推進工事（鴨川樹木伐採工その４）</td><td class="n">7,071,000円</td><td class="n ok">7,071,000円</td><td class="n">6,313,000円</td><td class="n ok">6,313,000円</td></tr>
+<tr><td class="nm" data-label="">さいたま市 拡第５３３２号配水支管布設工事</td><td class="n" data-label="公表の予定価格">11,390,000円</td><td class="n ok" data-label="当社の見込み">11,390,000円</td><td class="n" data-label="公表の最低制限価格">10,196,000円</td><td class="n ok" data-label="当社の見込み">10,196,000円</td></tr>
+<tr><td class="nm" data-label="">さいたま市 拡第５３３４号配水支管布設工事</td><td class="n" data-label="公表の予定価格">9,040,000円</td><td class="n ok" data-label="当社の見込み">9,040,000円</td><td class="n" data-label="公表の最低制限価格">8,090,000円</td><td class="n" data-label="当社の見込み">8,089,000円（−1,000円）</td></tr>
+<tr><td class="nm" data-label="">埼玉県 緊急浚渫推進工事（備前前堀川・樹木伐採工）</td><td class="n" data-label="公表の予定価格">10,124,000円</td><td class="n ok" data-label="当社の見込み">10,124,000円</td><td class="n" data-label="公表の最低制限価格">9,172,000円</td><td class="n ok" data-label="当社の見込み">9,172,000円</td></tr>
+<tr><td class="nm" data-label="">埼玉県 緊急浚渫推進工事（備前堀川・樹木伐採工）</td><td class="n" data-label="公表の予定価格">9,848,000円</td><td class="n ok" data-label="当社の見込み">9,848,000円</td><td class="n" data-label="公表の最低制限価格">8,897,000円</td><td class="n ok" data-label="当社の見込み">8,897,000円</td></tr>
+<tr><td class="nm" data-label="">埼玉県 ６３１７道安（区画線更新工上内間木外工区）</td><td class="n" data-label="公表の予定価格">19,133,000円</td><td class="n ok" data-label="当社の見込み">19,133,000円</td><td class="n" data-label="公表の最低制限価格">17,017,000円</td><td class="n ok" data-label="当社の見込み">17,017,000円</td></tr>
+<tr><td class="nm" data-label="">埼玉県 ６４１８緊急浚渫推進工事（鴨川樹木伐採工その４）</td><td class="n" data-label="公表の予定価格">7,071,000円</td><td class="n ok" data-label="当社の見込み">7,071,000円</td><td class="n" data-label="公表の最低制限価格">6,313,000円</td><td class="n ok" data-label="当社の見込み">6,313,000円</td></tr>
 </tbody></table></div>
 <div class="stat">
 <div><b>5件</b>予定価格・最低制限価格とも、公表と同じ金額でした（埼玉県の工事4件・さいたま市の工事1件）</div>
@@ -308,10 +319,10 @@ table.s th{background:var(--sky)!important;color:var(--navy)!important}
 </div>
 <p class="lead">深谷市が2026年11月に開札した水道の工事（<b>深谷市水道事業 配水管布設替工事（更新8-11工区）</b>・配水管の入れ替え）で、入札の前に自社開発の積算システム「ASK」が自動で出した見込みは、公表された予定価格より<b>0.03%（1万円）高め</b>でした。
 この1万円の中身を、公表された金額だけを手がかりに調べました。</p>
-<div class="kin" style="overflow-x:auto;margin:4px 0 12px"><table class="k">
+<div class="kin" style="overflow-x:auto;margin:4px 0 12px"><table class="k card">
 <thead><tr><th>金額で見る</th><th>公表</th><th>当社の入札前の見込み（ASK の自動）</th><th>公表との差</th><th>原因を直した計算</th></tr></thead><tbody>
-<tr><td class="d"><b>予定価格</b></td><td class="n">36,850,000円</td><td class="n">36,860,000円</td><td class="n">+10,000円</td><td class="n ok">36,850,000円（公表と同じ）</td></tr>
-<tr><td class="d"><b>最低制限価格</b></td><td class="n">33,282,000円</td><td class="n">33,292,000円</td><td class="n">+10,000円</td><td class="n">33,281,000円（差 −1,000円）</td></tr>
+<tr><td class="d" data-label=""><b>予定価格</b></td><td class="n" data-label="公表">36,850,000円</td><td class="n" data-label="当社の入札前の見込み（ASK の自動）">36,860,000円</td><td class="n" data-label="公表との差">+10,000円</td><td class="n ok" data-label="原因を直した計算">36,850,000円（公表と同じ）</td></tr>
+<tr><td class="d" data-label=""><b>最低制限価格</b></td><td class="n" data-label="公表">33,282,000円</td><td class="n" data-label="当社の入札前の見込み（ASK の自動）">33,292,000円</td><td class="n" data-label="公表との差">+10,000円</td><td class="n" data-label="原因を直した計算">33,281,000円（差 −1,000円）</td></tr>
 </tbody></table></div>
 <p style="font-size:13px;color:var(--sub);margin:2px 0 12px">最低制限価格の千円は、千円未満を切り捨てる境目の差です（直接工事費で約120円）。</p>
 <div class="stat">
@@ -370,10 +381,10 @@ table.s th{background:var(--sky)!important;color:var(--navy)!important}
 それでも、<b>開札の日に公表された2つの金額（予定価格と最低制限価格）</b>から逆に計算し、市が公表している資材の単価表と改定の日付まで照らすことで、差の大きな原因を突き止めました。<b>設計書の開示を待たずに、開札のすぐあとから原因を調べられる</b>のが、当社の答え合わせの強みです（<a href="#fukaya">NOTE 04</a> と同じ調べ方です）。</p>
 </div>
 <p class="lead">深谷市が2026年11月に開札した水道の工事（<b>深谷市水道事業 配水管布設替工事（更新8-13工区）</b>・配水管の入れ替え）で、入札の前に自社開発の積算システム「ASK」が自動で出した見込みは、公表された予定価格より<b>0.31%低め</b>でした。</p>
-<div class="kin" style="overflow-x:auto;margin:4px 0 12px"><table class="k">
+<div class="kin" style="overflow-x:auto;margin:4px 0 12px"><table class="k card">
 <thead><tr><th>金額で見る</th><th>公表</th><th>当社の入札前の見込み（ASK の自動）</th><th>公表との差</th><th>見つけた原因を直した計算</th></tr></thead><tbody>
-<tr><td class="d"><b>予定価格</b></td><td class="n">29,280,000円</td><td class="n">29,190,000円</td><td class="n">−90,000円</td><td class="n">29,230,000円（差 −50,000円）</td></tr>
-<tr><td class="d"><b>調査基準価格</b></td><td class="n">26,383,000円</td><td class="n">26,300,000円</td><td class="n">−83,000円</td><td class="n">26,340,000円（差 −43,000円）</td></tr>
+<tr><td class="d" data-label=""><b>予定価格</b></td><td class="n" data-label="公表">29,280,000円</td><td class="n" data-label="当社の入札前の見込み（ASK の自動）">29,190,000円</td><td class="n" data-label="公表との差">−90,000円</td><td class="n" data-label="見つけた原因を直した計算">29,230,000円（差 −50,000円）</td></tr>
+<tr><td class="d" data-label=""><b>調査基準価格</b></td><td class="n" data-label="公表">26,383,000円</td><td class="n" data-label="当社の入札前の見込み（ASK の自動）">26,300,000円</td><td class="n" data-label="公表との差">−83,000円</td><td class="n" data-label="見つけた原因を直した計算">26,340,000円（差 −43,000円）</td></tr>
 </tbody></table></div>
 <p class="pre" style="margin:2px 0 4px"><b>原因ごとの金額（予定価格への影響の目安）</b></p>
 <ul class="dot"><li>残土の処分費の単価の改定：約4万円低く出た</li><li>まだ分かっていない分：約5万円（市の方が多い）</li></ul>
@@ -427,10 +438,10 @@ table.s th{background:var(--sky)!important;color:var(--navy)!important}
 <section class="chap" id="norikata"><h2><small>NOTE 05 ・ 2026.12.19</small>県の河川工事で、少し高く出た原因を9つ全部突き止めました</h2>
 <p class="lead">埼玉県 熊谷県土整備事務所が2026年11月に開札した河川の工事（<b>河川改修（水辺）工事（法肩保護工その３）７１４</b>・堤防の法肩の防草ブロック・舗装・盛土などのある工事）で、入札の前に当社が出した見込みは、公表された予定価格より<b>0.39%高め</b>でした。
 県が公表している設計書（金額の入ったもの）と1行ずつ比べて、原因を全部突き止めました。</p>
-<div class="kin" style="overflow-x:auto;margin:4px 0 12px"><table class="k">
+<div class="kin" style="overflow-x:auto;margin:4px 0 12px"><table class="k card">
 <thead><tr><th>金額で見る</th><th>公表</th><th>当社の入札前の見込み</th><th>公表との差</th><th>原因を全部直した計算</th></tr></thead><tbody>
-<tr><td class="d"><b>予定価格</b></td><td class="n">43,306,000円</td><td class="n">43,476,000円</td><td class="n">+170,000円</td><td class="n ok">43,306,000円（公表と同じ）</td></tr>
-<tr><td class="d"><b>最低制限価格</b></td><td class="n">39,042,000円</td><td class="n">39,193,000円</td><td class="n">+151,000円</td><td class="n ok">39,042,000円（公表と同じ）</td></tr>
+<tr><td class="d" data-label=""><b>予定価格</b></td><td class="n" data-label="公表">43,306,000円</td><td class="n" data-label="当社の入札前の見込み">43,476,000円</td><td class="n" data-label="公表との差">+170,000円</td><td class="n ok" data-label="原因を全部直した計算">43,306,000円（公表と同じ）</td></tr>
+<tr><td class="d" data-label=""><b>最低制限価格</b></td><td class="n" data-label="公表">39,042,000円</td><td class="n" data-label="当社の入札前の見込み">39,193,000円</td><td class="n" data-label="公表との差">+151,000円</td><td class="n ok" data-label="原因を全部直した計算">39,042,000円（公表と同じ）</td></tr>
 </tbody></table></div>
 <p class="pre" style="margin:2px 0 4px"><b>原因ごとの金額（予定価格への影響の目安）</b></p>
 <ul class="dot"><li>共通仮設費の積上げ（現場の環境をよくする費用）：約8.9万円高く出た</li><li>舗装の材料の「東京の値」：約8.7万円高く出た</li><li>舗装の乳剤の「東京の値」：約1.0万円高く出た</li><li>前の月の砕石の値：約1.2万円低く出た</li><li>借りる機械の比 ほか：約0.4万円低く出た</li></ul>
@@ -488,10 +499,10 @@ table.s th{background:var(--sky)!important;color:var(--navy)!important}
 <section class="chap" id="hokata6"><h2><small>NOTE 07 ・ 2026.12.19</small>県の河川の工事で、少し高く出た原因を4つ全部突き止めました</h2>
 <p class="lead">埼玉県 川越県土整備事務所が2026年10月に開札した河川の工事（<b>河改（水辺）（法肩保護工）６</b>・堤防の法肩のブロック・舗装の取り壊し・除草などのある工事）で、入札の前に当社が出した見込みは、公表された予定価格より<b>0.13%高め</b>でした。
 県が公表している設計書（金額の入ったもの）と1行ずつ比べて、原因を全部突き止めました。</p>
-<div class="kin" style="overflow-x:auto;margin:4px 0 12px"><table class="k">
+<div class="kin" style="overflow-x:auto;margin:4px 0 12px"><table class="k card">
 <thead><tr><th>金額で見る</th><th>公表</th><th>当社の入札前の見込み</th><th>公表との差</th><th>原因を全部直した計算</th></tr></thead><tbody>
-<tr><td class="d"><b>予定価格</b></td><td class="n">26,664,000円</td><td class="n">26,698,000円</td><td class="n">+34,000円</td><td class="n ok">26,664,000円（公表と同じ）</td></tr>
-<tr><td class="d"><b>調査基準価格</b></td><td class="n">24,012,000円</td><td class="n">24,043,000円</td><td class="n">+31,000円</td><td class="n ok">24,012,000円（公表と同じ）</td></tr>
+<tr><td class="d" data-label=""><b>予定価格</b></td><td class="n" data-label="公表">26,664,000円</td><td class="n" data-label="当社の入札前の見込み">26,698,000円</td><td class="n" data-label="公表との差">+34,000円</td><td class="n ok" data-label="原因を全部直した計算">26,664,000円（公表と同じ）</td></tr>
+<tr><td class="d" data-label=""><b>調査基準価格</b></td><td class="n" data-label="公表">24,012,000円</td><td class="n" data-label="当社の入札前の見込み">24,043,000円</td><td class="n" data-label="公表との差">+31,000円</td><td class="n ok" data-label="原因を全部直した計算">24,012,000円（公表と同じ）</td></tr>
 </tbody></table></div>
 <p class="pre" style="margin:2px 0 4px"><b>原因ごとの金額（予定価格への影響の目安）</b></p>
 <ul class="dot"><li>機械の損料の「新しい年度の表」の上乗せ：約3.7万円高く出た</li><li>燃料の比：約0.1万円高く出た</li><li>再生砕石の比：約0.3万円低く出た</li><li>刈った草の運搬の条件：約0.3万円低く出た</li><li>刈った草の処分の費用の数え方：約0.2万円高く出た</li></ul>
@@ -548,10 +559,10 @@ table.s th{background:var(--sky)!important;color:var(--navy)!important}
 <section class="chap" id="uenoyama"><h2><small>NOTE 08 ・ 2026.12.19</small>県の砂防の工事で、低く出た原因を仕様書の1行まで突き止めました</h2>
 <p class="lead">埼玉県 東松山県土整備事務所が2026年10月に開札した砂防の工事（<b>総土除）砂防施設（補助）工事（上の山集水ボーリング工Ｒ８）</b>・地すべりを防ぐために地下の水を抜く井戸（集水ボーリング）などの工事）で、入札の前に当社が出した見込みは、公表された予定価格より<b>0.24%低め</b>でした。
 県が公表している設計書と1行ずつ比べて、原因を全部突き止めました。</p>
-<div class="kin" style="overflow-x:auto;margin:4px 0 12px"><table class="k">
+<div class="kin" style="overflow-x:auto;margin:4px 0 12px"><table class="k card">
 <thead><tr><th>金額で見る</th><th>公表</th><th>当社の入札前の見込み</th><th>公表との差</th><th>原因を全部直した計算</th></tr></thead><tbody>
-<tr><td class="d"><b>予定価格</b></td><td class="n">128,372,000円</td><td class="n">128,069,000円</td><td class="n">−303,000円</td><td class="n ok">128,372,000円（公表と同じ）</td></tr>
-<tr><td class="d"><b>調査基準価格</b></td><td class="n">116,636,000円</td><td class="n">116,355,000円</td><td class="n">−281,000円</td><td class="n ok">116,636,000円（公表と同じ）</td></tr>
+<tr><td class="d" data-label=""><b>予定価格</b></td><td class="n" data-label="公表">128,372,000円</td><td class="n" data-label="当社の入札前の見込み">128,069,000円</td><td class="n" data-label="公表との差">−303,000円</td><td class="n ok" data-label="原因を全部直した計算">128,372,000円（公表と同じ）</td></tr>
+<tr><td class="d" data-label=""><b>調査基準価格</b></td><td class="n" data-label="公表">116,636,000円</td><td class="n" data-label="当社の入札前の見込み">116,355,000円</td><td class="n" data-label="公表との差">−281,000円</td><td class="n ok" data-label="原因を全部直した計算">116,636,000円（公表と同じ）</td></tr>
 </tbody></table></div>
 <p class="pre" style="margin:2px 0 4px"><b>原因ごとの金額（予定価格への影響の目安）</b></p>
 <ul class="dot"><li>集めた水を流す管の太さ：約19.0万円低く出た</li><li>井戸に入れる塩ビの管の値：約16.2万円低く出た</li><li>排水管の継手：約1.5万円低く出た</li><li>仮設材の運搬の二重の計上：約3.5万円高く出た</li><li>燃料・生コンの比：約2.9万円高く出た</li></ul>
@@ -608,10 +619,10 @@ table.s th{background:var(--sky)!important;color:var(--navy)!important}
 <section class="chap" id="nishikawaguchi"><h2><small>NOTE 09 ・ 2026.12.19</small>県の電線地中化の工事で、打ち消し合っていた高い差と低い差を分けました</h2>
 <p class="lead">埼玉県 さいたま県土整備事務所が2026年10月に開札した道路の工事（<b>６６１０電線地中化（道路）整備工事（西川口工区その１）</b>・電線を地下に入れるための管路と桝の工事）で、入札の前に当社が出した見込みは、公表された予定価格より<b>0.56%低め</b>でした。
 差は小さく見えますが、中を分けると、低く出た所と高く出た所が打ち消し合っていました。県が公表している設計書と1行ずつ比べて、原因を全部突き止めました。</p>
-<div class="kin" style="overflow-x:auto;margin:4px 0 12px"><table class="k">
+<div class="kin" style="overflow-x:auto;margin:4px 0 12px"><table class="k card">
 <thead><tr><th>金額で見る</th><th>公表</th><th>当社の入札前の見込み</th><th>公表との差</th><th>原因を全部直した計算</th></tr></thead><tbody>
-<tr><td class="d"><b>予定価格</b></td><td class="n">92,791,000円</td><td class="n">92,271,000円</td><td class="n">−520,000円</td><td class="n ok">92,791,000円（公表と同じ）</td></tr>
-<tr><td class="d"><b>最低制限価格</b></td><td class="n">83,578,000円</td><td class="n">83,062,000円</td><td class="n">−516,000円</td><td class="n ok">83,578,000円（公表と同じ）</td></tr>
+<tr><td class="d" data-label=""><b>予定価格</b></td><td class="n" data-label="公表">92,791,000円</td><td class="n" data-label="当社の入札前の見込み">92,271,000円</td><td class="n" data-label="公表との差">−520,000円</td><td class="n ok" data-label="原因を全部直した計算">92,791,000円（公表と同じ）</td></tr>
+<tr><td class="d" data-label=""><b>最低制限価格</b></td><td class="n" data-label="公表">83,578,000円</td><td class="n" data-label="当社の入札前の見込み">83,062,000円</td><td class="n" data-label="公表との差">−516,000円</td><td class="n ok" data-label="原因を全部直した計算">83,578,000円（公表と同じ）</td></tr>
 </tbody></table></div>
 <p class="pre" style="margin:2px 0 4px"><b>原因ごとの金額（予定価格への影響の目安）</b></p>
 <ul class="dot"><li>管路の材料：約152万円低く出た</li><li>残土の受入れの費用の数え方（処分費等）：約55万円高く出た</li><li>樹木の撤去（借りた表）：約38万円高く出た</li><li>土留めの板の借り賃（推定）：約23万円高く出た</li><li>機械の損料の表の年度：約7万円高く出た</li><li>そのほかの小さな行：約23万円低く出た</li></ul>
@@ -678,10 +689,10 @@ table.s th{background:var(--sky)!important;color:var(--navy)!important}
 <section class="chap" id="hyoushiki"><h2><small>NOTE 10 ・ 2026.12.19</small>県の大型標識の工事で、約11%高く出た原因は「経費の対象」の区分でした</h2>
 <p class="lead">埼玉県 東松山県土整備事務所が2026年10月に開札した道路の工事（<b>道路安全施設工事（大型道路標識更新工その４）</b>・道路の上に張り出す大型の案内標識の建て替え）で、入札の前に当社が出した見込みは、公表された予定価格より<b>10.84%高め</b>でした。
 県が公表している設計書と1行ずつ比べて、原因を全部突き止めました。</p>
-<div class="kin" style="overflow-x:auto;margin:4px 0 12px"><table class="k">
+<div class="kin" style="overflow-x:auto;margin:4px 0 12px"><table class="k card">
 <thead><tr><th>金額で見る</th><th>公表</th><th>当社の入札前の見込み</th><th>公表との差</th><th>原因を全部直した計算</th></tr></thead><tbody>
-<tr><td class="d"><b>予定価格</b></td><td class="n">41,143,000円</td><td class="n">45,603,000円</td><td class="n">+4,460,000円</td><td class="n ok">41,143,000円（公表と同じ）</td></tr>
-<tr><td class="d"><b>調査基準価格</b></td><td class="n">37,001,000円</td><td class="n">40,873,000円</td><td class="n">+3,872,000円</td><td class="n ok">37,001,000円（公表と同じ）</td></tr>
+<tr><td class="d" data-label=""><b>予定価格</b></td><td class="n" data-label="公表">41,143,000円</td><td class="n" data-label="当社の入札前の見込み">45,603,000円</td><td class="n" data-label="公表との差">+4,460,000円</td><td class="n ok" data-label="原因を全部直した計算">41,143,000円（公表と同じ）</td></tr>
+<tr><td class="d" data-label=""><b>調査基準価格</b></td><td class="n" data-label="公表">37,001,000円</td><td class="n" data-label="当社の入札前の見込み">40,873,000円</td><td class="n" data-label="公表との差">+3,872,000円</td><td class="n ok" data-label="原因を全部直した計算">37,001,000円（公表と同じ）</td></tr>
 </tbody></table></div>
 <p class="pre" style="margin:2px 0 4px"><b>原因ごとの金額（予定価格への影響の目安）</b></p>
 <ul class="dot"><li>標識の柱の材料を経費の対象に入れた：約456万円高く出た</li><li>標識の設置の行（推定）：約13万円高く出た</li><li>撤去の行（前の年度の値のまま）：約8万円低く出た</li><li>鉄くずの売却分の扱い：約6.5万円低く出た</li></ul>
@@ -739,10 +750,10 @@ table.s th{background:var(--sky)!important;color:var(--navy)!important}
 <section class="chap" id="kyugetsu"><h2><small>NOTE 02 ・ 2026.12.19</small>県の橋の補修工事で、小さく見えた差の中身を1行ずつ調べました</h2>
 <p class="lead">埼玉県 秩父県土整備事務所が2026年10月に開札した橋の耐震補強の工事（<b>橋りょう修繕工事（久月上橋耐震補強工）</b>）で、当社が入札の前に出した見込みは、公表された予定価格より<b>0.17%低い</b>だけでした（<a href="kotae.html">答え合わせの成績</a>に、直さずに載せている工事です）。
 差は小さく見えますが、県が公表している設計書（金額の入ったもの）と1行ずつ比べると、<b>低く出た誤りと高く出た誤りが打ち消し合っていた</b>ことが分かりました。</p>
-<div class="kin" style="overflow-x:auto;margin:4px 0 12px"><table class="k">
+<div class="kin" style="overflow-x:auto;margin:4px 0 12px"><table class="k card">
 <thead><tr><th>金額で見る</th><th>公表</th><th>当社の入札前の見込み</th><th>公表との差</th><th>原因を全部直した計算</th></tr></thead><tbody>
-<tr><td class="d"><b>予定価格</b></td><td class="n">30,268,000円</td><td class="n">30,216,000円</td><td class="n">−52,000円</td><td class="n ok">30,268,000円（公表と同じ）</td></tr>
-<tr><td class="d"><b>最低制限価格</b></td><td class="n">26,805,000円</td><td class="n">26,759,000円</td><td class="n">−46,000円</td><td class="n ok">26,805,000円（公表と同じ）</td></tr>
+<tr><td class="d" data-label=""><b>予定価格</b></td><td class="n" data-label="公表">30,268,000円</td><td class="n" data-label="当社の入札前の見込み">30,216,000円</td><td class="n" data-label="公表との差">−52,000円</td><td class="n ok" data-label="原因を全部直した計算">30,268,000円（公表と同じ）</td></tr>
+<tr><td class="d" data-label=""><b>最低制限価格</b></td><td class="n" data-label="公表">26,805,000円</td><td class="n" data-label="当社の入札前の見込み">26,759,000円</td><td class="n" data-label="公表との差">−46,000円</td><td class="n ok" data-label="原因を全部直した計算">26,805,000円（公表と同じ）</td></tr>
 </tbody></table></div>
 <p class="pre" style="margin:2px 0 4px"><b>原因ごとの金額（予定価格への影響の目安）</b></p>
 <ul class="dot"><li>巻立てコンクリートの単価の組み立て：約6.4万円低く出た</li><li>機械の損料の表の年度：約5.5万円高く出た</li><li>足場の単価の中のクレーンの値段：約3.2万円低く出た</li><li>ガス圧接：約0.8万円低く出た</li><li>鉄筋の材料：約0.7万円低く出た</li><li>鉄筋の組立の雑費：約0.4万円高く出た</li></ul>
@@ -806,10 +817,10 @@ table.s th{background:var(--sky)!important;color:var(--navy)!important}
 <section class="chap" id="kamekubo"><h2><small>NOTE 03 ・ 2026.12.19</small>県の道路改良工事で、公表価格より低く出た原因を行ごとに突き止めました</h2>
 <p class="lead">埼玉県 川越県土整備事務所が2026年7月に開札した道路改良の工事（<b>自通環（さいふじ所外（亀久保外）道路改良ほか）その３</b>・木の伐採・舗装・路面標示などのある工事）を、開札のあとに、入札前に公開されていた資料だけで、自社開発の積算システム「ASK」で計算し直しました。
 県が公表した予定価格と比べると<b>0.58%低く</b>出ました。県が公表している設計書（金額の入ったもの）と1行ずつ比べて、原因を全部突き止めました。</p>
-<div class="kin" style="overflow-x:auto;margin:4px 0 12px"><table class="k">
+<div class="kin" style="overflow-x:auto;margin:4px 0 12px"><table class="k card">
 <thead><tr><th>金額で見る</th><th>公表</th><th>当社の積算（開札後の練習）</th><th>公表との差</th><th>原因を全部直した計算</th></tr></thead><tbody>
-<tr><td class="d"><b>予定価格</b></td><td class="n">106,679,000円</td><td class="n">106,060,000円</td><td class="n">−619,000円</td><td class="n ok">106,679,000円（公表と同じ）</td></tr>
-<tr><td class="d"><b>最低制限価格</b></td><td class="n">96,395,000円</td><td class="n">95,833,000円</td><td class="n">−562,000円</td><td class="n">―</td></tr>
+<tr><td class="d" data-label=""><b>予定価格</b></td><td class="n" data-label="公表">106,679,000円</td><td class="n" data-label="当社の積算（開札後の練習）">106,060,000円</td><td class="n" data-label="公表との差">−619,000円</td><td class="n ok" data-label="原因を全部直した計算">106,679,000円（公表と同じ）</td></tr>
+<tr><td class="d" data-label=""><b>最低制限価格</b></td><td class="n" data-label="公表">96,395,000円</td><td class="n" data-label="当社の積算（開札後の練習）">95,833,000円</td><td class="n" data-label="公表との差">−562,000円</td><td class="n" data-label="原因を全部直した計算">―</td></tr>
 </tbody></table></div>
 <p class="pre" style="margin:2px 0 4px"><b>原因ごとの金額（予定価格への影響の目安）</b></p>
 <ul class="dot"><li>低く出た誤りの合計：約98万円（木の伐採の表の読み落とし 約44万円・路面標示の材料 約23万円・排水の管 約18万円・特殊な作業の雑費 約8万円 など）</li><li>高く出た誤りの合計：約36万円（殻の運搬の条件 約22万円・境界ブロックの材料の比 約10万円 など）</li></ul>
@@ -867,10 +878,10 @@ table.s th{background:var(--sky)!important;color:var(--navy)!important}
 <section class="chap" id="otsuka"><h2><small>NOTE 01 ・ 2026.12.19</small>小川町の下水道工事で、公表価格との差の原因を全部突き止めました</h2>
 <p class="lead">小川町が2026年7月に開札した下水道工事（<b>小川公共下水道1-5分区26-1号枝線工事</b>・推進工と小型立坑のある工事）を、開札のあとに、入札前に公開されていた資料（仕様書・積算参考資料・図面など）だけで積算し直しました。<br>
 町が公表した予定価格・最低制限価格と比べると、当社の積算は<b>1%未満ですが高め</b>に出ました。そこで差の原因を1つずつ調べました。</p>
-<div class="kin" style="overflow-x:auto;margin:4px 0 12px"><table class="k">
+<div class="kin" style="overflow-x:auto;margin:4px 0 12px"><table class="k card">
 <thead><tr><th>金額で見る</th><th>公表</th><th>当社の積算（開札後の練習）</th><th>公表との差</th><th>3つを町の考え方に替えた計算</th></tr></thead><tbody>
-<tr><td class="d"><b>予定価格</b></td><td class="n">117,253,000円</td><td class="n">117,547,000円</td><td class="n">+294,000円</td><td class="n">117,254,000円（差 +1,000円）</td></tr>
-<tr><td class="d"><b>最低制限価格</b></td><td class="n">106,410,000円</td><td class="n">106,681,000円</td><td class="n">+271,000円</td><td class="n">106,412,000円（差 +2,000円）</td></tr>
+<tr><td class="d" data-label=""><b>予定価格</b></td><td class="n" data-label="公表">117,253,000円</td><td class="n" data-label="当社の積算（開札後の練習）">117,547,000円</td><td class="n" data-label="公表との差">+294,000円</td><td class="n" data-label="3つを町の考え方に替えた計算">117,254,000円（差 +1,000円）</td></tr>
+<tr><td class="d" data-label=""><b>最低制限価格</b></td><td class="n" data-label="公表">106,410,000円</td><td class="n" data-label="当社の積算（開札後の練習）">106,681,000円</td><td class="n" data-label="公表との差">+271,000円</td><td class="n" data-label="3つを町の考え方に替えた計算">106,412,000円（差 +2,000円）</td></tr>
 </tbody></table></div>
 <p class="pre" style="margin:2px 0 4px"><b>原因ごとの金額（予定価格への影響の目安）</b></p>
 <ul class="dot"><li>マンホールのつなぎ目の部品の型：直接工事費で約10.5万円高く出た</li><li>立坑を掘る機械の1時間の値段：直接工事費で約8.7万円高く出た</li><li>水をくみ出す日数（35.1日を36日に切り上げ）：直接工事費で約3.4万円高く出た</li></ul>
