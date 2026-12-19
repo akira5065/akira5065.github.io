@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>答え合わせの研究ノート（差の原因を突き止める）｜積算技術研究室｜株式会社新井設備工業</title>
-<meta name="description" content="株式会社新井設備工業 積算技術研究室の研究ノート。開札のあとに積算し直し、発注者が公表した予定価格との差の原因を1つずつ突き止めた記録です。県の橋の補修工事・道路改良工事、小川町の下水道工事（小型立坑・推進）では、差の原因を3つ突き止め、直すと公表価格と千円単位で一致しました。">
+<meta name="description" content="株式会社新井設備工業 積算技術研究室の研究ノート。開札のあとに積算し直し、発注者が公表した予定価格との差の原因を1つずつ突き止めた記録です。金額入りの設計書がまだ開示されていない深谷市の水道工事でも、公表された予定価格と最低制限価格から原因を突き止めました。県の橋の補修工事・道路改良工事、小川町の下水道工事（小型立坑・推進）では、差の原因を3つ突き止め、直すと公表価格と千円単位で一致しました。">
 <link rel="canonical" href="https://akira5065.github.io/kotae-kenkyu.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="株式会社新井設備工業">
@@ -220,10 +220,67 @@ table.s th{background:var(--sky)!important;color:var(--navy)!important}
 </section>
 
 <nav class="toc" aria-label="この頁の目次">
-  <div class="container"><ul><li><a href="#kyugetsu">県の橋の補修工事</a></li><li><a href="#kamekubo">県の道路改良工事</a></li><li><a href="#otsuka">小川町の下水道工事</a></li><li><a href="#genin">差の原因3つ</a></li><li><a href="#tashikame">確かめ方</a></li><li><a href="#tsugi">次の積算へ</a></li><li><a href="#mikata">この記録について</a></li></ul></div>
+  <div class="container"><ul><li><a href="#fukaya">設計書の開示前に分かる（深谷市の水道工事）</a></li><li><a href="#kyugetsu">県の橋の補修工事</a></li><li><a href="#kamekubo">県の道路改良工事</a></li><li><a href="#otsuka">小川町の下水道工事</a></li><li><a href="#genin">差の原因3つ</a></li><li><a href="#tashikame">確かめ方</a></li><li><a href="#tsugi">次の積算へ</a></li><li><a href="#mikata">この記録について</a></li></ul></div>
 </nav>
 
 <main class="doc"><div class="container">
+
+<section class="chap" id="fukaya"><h2><small>NOTE 04 ・ 2026.12.19</small>金額入りの設計書がまだ開示されていない工事でも、差の原因を突き止めました</h2>
+<div style="border:2px solid #b42318;border-radius:10px;background:#fff6f4;padding:14px 18px;margin:0 0 16px">
+<p style="margin:0;font-size:16px;line-height:1.8"><b>この工事の「金額入りの設計書」は、まだ発注者から開示されていません。</b><br>
+それでも、<b>開札の日に公表された2つの金額（予定価格と最低制限価格）</b>から逆に計算し、同じ発注者がすでに開示しているほかの工区の設計書と照らすことで、差の原因を突き止めました。<b>設計書の開示を待たずに、開札のすぐあとから原因を調べられる</b>のが、当社の答え合わせの強みです。</p>
+</div>
+<p class="lead">深谷市が2026年11月に開札した水道の工事（<b>深谷市水道事業 配水管布設替工事（更新8-11工区）</b>・配水管の入れ替え）で、入札の前に当社の積算の道具が自動で出した見込みは、公表された予定価格より<b>0.03%（1万円）高め</b>でした。
+この1万円の中身を、公表された金額だけを手がかりに調べました。</p>
+<div class="stat">
+<div><b>開示前</b>この工区の金額入りの設計書はまだ届いていません（開示を請求中）。使ったのは公表の2つの金額と、ほかの工区の開示済みの設計書です</div>
+<div><b>ぴったり</b>見つけた原因を全部直すと、予定価格は公表と同じ金額になりました</div>
+<div><b>千円</b>最低制限価格は千円だけ残りました（千円未満を切り捨てる境目の差です）</div>
+</div>
+<p class="pre">差の原因は大きく3つでした（帯の長さは差の大きさの割合です）。</p>
+<div class="bar" role="img" aria-label="差の割合：①約9割、②と③は合わせて約1割">
+<span style="flex:9860;background:#b42318">①</span><span style="flex:650;background:#d9822b"></span><span style="flex:530;background:#2f6f9f"></span>
+</div>
+<div class="barcap"><span style="flex:9860">①残土を運ぶ日数の決め方（高く出た）</span><span style="flex:1180">②③</span></div>
+
+<div class="cause c1"><h3><span class="no">1</span>残土をダンプで運ぶ日数の決め方</h3>
+<dl>
+<dt>資料の書き方</dt><dd>掘った土を10tダンプで処分場まで運ぶ作業で、運ぶ距離から日数を決めます。</dd>
+<dt>当社</dt><dd>国の表から、距離に合わせて割り算した日数（端数のある値）を使っていました（高く出ました。いちばん大きい原因です）。</dd>
+<dt>市</dt><dd>水道工事の積算の本（水道事業実務必携）の表の値を、そのまま使っていました。ほかの2つの工区の開示済みの設計書で、同じ使い方をしていると確かめました。</dd>
+<dt>どちらの誤り</dt><dd><b>当社の誤り</b>です。市の決め方に合わせます。</dd>
+</dl></div>
+
+<div class="cause c2"><h3><span class="no">2</span>物価本の「Web版」にだけ載っている管材</h3>
+<dl>
+<dt>資料の書き方</dt><dd>ポリエチレンの水道管の継手の単価は、2つの物価本の平均で決めます。</dd>
+<dt>当社</dt><dd>紙の本に載っていない3品（細い曲がり管2種類と、太さの変わる管）を、片方の本の値だけで計算していました（少し低く出ました）。</dd>
+<dt>市</dt><dd>物価本のWeb版にだけ載っている値も入れて、2つの平均にしていました。Web版を読んで確かめると、ほかの工区で市が使った値とも合いました。</dd>
+<dt>どちらの誤り</dt><dd><b>当社の誤り</b>です。</dd>
+</dl></div>
+
+<div class="cause c3" style="border-left-color:#2f6f9f"><h3><span class="no" style="background:#2f6f9f">3</span>小さな端数の扱い</h3>
+<dl>
+<dt>資料の書き方</dt><dd>継手をつなぐ作業の雑費、水を通す試験の金額、給水の小さな部品の単価です。</dd>
+<dt>当社</dt><dd>雑費を入れていない・試験の金額を丸めていた・部品の単価の出どころが違っていた、の3つでした（高い方と低い方があり、ほぼ打ち消し合っていました）。</dd>
+<dt>市</dt><dd>雑費は1%を入れ、試験の金額は丸めず、部品は市の値でした。</dd>
+<dt>どちらの誤り</dt><dd><b>当社の誤り</b>です。</dd>
+</dl></div>
+
+<p class="pre" style="margin-top:18px"><b>設計書がなくても原因が分かる理由</b></p>
+<ul class="dot">
+<li>予定価格と最低制限価格は、どちらも同じ直接工事費から、決まった経費の式で計算されます。2つの金額が<b>同時に</b>合う直接工事費は、とても狭い幅に決まります。当社の経費の式で1円きざみに探して、市の直接工事費がどの幅にあるかを出しました。</li>
+<li>その幅と当社の見込みとの差から、「どの種類の費用が、いくらくらい違うか」をしぼり込みました。</li>
+<li>しぼり込んだ候補を、同じ市がすでに開示しているほかの工区の設計書と、物価本（Web版を含む）で1つずつ確かめました。</li>
+<li>全部直すと、予定価格は公表とぴったり、最低制限価格は千円の差になりました。市の誤りは見つかっていません。残りの千円は、この工区の設計書が届いたら行ごとに確かめます。</li>
+</ul>
+<p class="pre" style="margin-top:14px"><b>次の積算に生かすこと</b></p>
+<ul class="dot">
+<li>ダンプの運搬の日数は、発注者が使う本の表の値に合わせるよう道具を直します。</li>
+<li>Web版にだけ載る品は「片方の本だけ」と印を出し、入札の前にWeb版の値も読みます。</li>
+<li>雑費・試験の金額・小さな部品の単価も、市の決め方に合わせます。</li>
+</ul>
+</section>
 
 <section class="chap" id="kyugetsu"><h2><small>NOTE 02 ・ 2026.12.19</small>県の橋の補修工事で、小さく見えた差の中身を1行ずつ調べました</h2>
 <p class="lead">埼玉県 秩父県土整備事務所が2026年10月に開札した橋の耐震補強の工事（<b>橋りょう修繕工事（久月上橋耐震補強工）</b>）で、当社が入札の前に出した見込みは、公表された予定価格より<b>0.17%低い</b>だけでした（<a href="kotae.html">答え合わせの成績</a>に、直さずに載せている工事です）。
@@ -400,7 +457,8 @@ table.s th{background:var(--sky)!important;color:var(--navy)!important}
 <section class="chap" id="mikata"><h2><small>NOTE</small>この記録について</h2>
 <ul class="dot">
 <li>NOTE 01（小川町の下水道工事）と NOTE 03（県の道路改良工事）は、開札のあとに行った練習です。入札には使っていません。答えを見てからの再計算を含むため、<a href="kotae.html">答え合わせの成績</a>（入札前の見込みだけを数えた的中率）には入れていません。</li>
-<li>NOTE 02（県の橋の補修工事）は、入札の前に出した見込みを、開札のあとに調べたものです。見込みそのものは、成績の頁に直さずに載せています。</li>
+<li>NOTE 02（県の橋の補修工事）と NOTE 04（深谷市の水道工事）は、入札の前に出した見込みを、開札のあとに調べたものです。見込みそのものは、成績の頁に直さずに載せています。</li>
+<li>NOTE 04 は、その工区の金額入りの設計書が開示される前に、公表された予定価格・最低制限価格と、ほかの工区の開示済みの設計書から調べたものです。設計書が届いたら、残りを確かめて書き足します。</li>
 <li>当社の積算の金額と、発注者の設計書の行ごとの金額は載せていません。</li>
 <li>発注者・入札された会社を評価するものではありません。資料の読み方の違いを、次の積算に生かすための記録です。</li>
 </ul>
