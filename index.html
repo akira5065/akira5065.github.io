@@ -663,6 +663,7 @@ table.pw{width:100%;border-collapse:collapse;font-size:14px}
     <ul>
       <!-- 固定のお知らせ（常にいちばん上に表示。class="pin" と CSS の order で、上に何を足しても先頭に出ます）。新しいお知らせはこの行の下に足す -->
       <li class="pin"><a href="policy.html"><time datetime="2026-11-22">2026.11.22</time><span><b class="pin-tag">重要</b>「反社会的勢力の排除およびハラスメント防止に関する基本方針」を掲載しています</span></a></li>
+      <li><a href="kotae-kenkyu.html#douga"><time datetime="2026-12-21">2026.12.21</time><span>積算技術研究室：動画「数字の、内側へ。」を公開しました（自社開発の積算システム ASK の仕組みと操作、答え合わせで差の原因を突き止めるまでを2分半で）</span></a></li>
       <li><a href="kotae-kenkyu.html#matome"><time datetime="2026-12-19">2026.12.19</time><span>積算技術研究室：研究ノートを11本に。入札前の見込みが公表と同じ金額だった5件と、県の砂防・電線地中化・大型標識などの工事の差の原因を公開しました</span></a></li>
       <li><a href="kotae-kenkyu.html#norikata"><time datetime="2026-12-19">2026.12.19</time><span>積算技術研究室：研究ノートに、県の河川工事を足しました（少し高く出た原因を9つ全部突き止め、直すと公表価格と同じ金額）</span></a></li>
       <li><a href="kotae-kenkyu.html#fukaya"><time datetime="2026-12-19">2026.12.19</time><span>積算技術研究室：研究ノートに、深谷市の水道工事を足しました（金額入りの設計書が開示される前でも、公表された2つの金額から差の原因を突き止めた記録）</span></a></li>
@@ -907,6 +908,7 @@ table.pw{width:100%;border-collapse:collapse;font-size:14px}
       <div class="vlist">
         <button type="button" class="v-item on" data-yt="y0HcMpmDoto" data-poster="img/cm_intelli_poster.jpg"><img src="img/cm_intelli_poster.jpg" alt=""><span><b>CM「暮らしの足元を、作り、守る。」</b><small>65秒・YouTube</small></span></button>
         <button type="button" class="v-item" data-src="arai_cm_v5.mp4" data-poster="arai_cm_v2_poster.jpg"><img src="arai_cm_v2_poster.jpg" alt=""><span><b>CM「水を識り、まちを支える。」</b><small>32秒</small></span></button>
+        <button type="button" class="v-item" data-yt="fFAwgrHFsoc" data-poster="img/sekisan_kenkyu_poster.jpg"><img src="img/sekisan_kenkyu_poster.jpg" alt=""><span><b>積算技術研究室「数字の、内側へ。」</b><small>2分27秒・自社開発の積算システム ASK の中と操作・YouTube</small></span></button>
         <button type="button" class="v-item" data-src="touketsu_2026.mp4?v=2" data-poster="touketsu_2026_poster.jpg"><img src="touketsu_2026_poster.jpg" alt=""><span><b>冬の水道、凍結に備えましょう</b><small>約1分47秒・声と字幕</small></span></button>
       </div>
     </div>
@@ -1214,9 +1216,9 @@ draw();
 // 動画：CMと会社紹介を切り替える
 var mv=document.getElementById('mv'),vItems=document.querySelectorAll('button.v-item'),mvBox=mv.parentNode;
 function ytFrame(id,title){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1';f.title=title;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;return f}
-function ytLog(title){try{window.dataLayer=window.dataLayer||[];(function(){window.dataLayer.push(arguments);})('event','douga_cm_intelli',{video_title:title});}catch(e){}}
+function ytLog(title,id){try{window.dataLayer=window.dataLayer||[];(function(){window.dataLayer.push(arguments);})('event',id==='fFAwgrHFsoc'?'douga_sekisan_kenkyu':'douga_cm_intelli',{video_title:title});}catch(e){}}
 function mvClear(){[].forEach.call(mvBox.querySelectorAll('iframe,.yt-cover'),function(n){n.parentNode.removeChild(n)})}
-function mvYt(id,title){mv.pause();mv.hidden=true;mvClear();mvBox.appendChild(ytFrame(id,title));ytLog(title)}
+function mvYt(id,title){mv.pause();mv.hidden=true;mvClear();mvBox.appendChild(ytFrame(id,title));ytLog(title,id)}
 var mvCover=document.getElementById('mvYt');
 if(mvCover)mvCover.addEventListener('click',function(){mvYt(mvCover.dataset.yt,mvCover.dataset.title)});
 vItems.forEach(function(b){b.addEventListener('click',function(){
