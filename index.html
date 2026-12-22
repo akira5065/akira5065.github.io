@@ -154,17 +154,24 @@ a{color:inherit}
 
 /* ---------- お知らせ ---------- */
 .news{background:var(--bg);border-bottom:1px solid var(--line)}
-.news .in{display:flex;align-items:center;gap:36px;padding:26px 24px;max-width:var(--max);margin:0 auto}
-.news h2{font-family:var(--en);font-size:15px;letter-spacing:.2em;color:var(--navy);flex-shrink:0;line-height:1.3}
+.news .in{display:flex;align-items:flex-start;gap:36px;padding:28px 24px;max-width:var(--max);margin:0 auto}
+.news h2{font-family:var(--en);font-size:15px;letter-spacing:.2em;color:var(--navy);flex-shrink:0;line-height:1.3;padding-top:12px}
 .news h2 small{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.1em;color:var(--sub);font-weight:500}
-.news ul{list-style:none;flex:1;display:grid;gap:4px}
-.news a{display:flex;gap:18px;text-decoration:none;font-size:14.5px;padding:4px 0}
-.news a:hover span{color:var(--blue);text-decoration:underline}
-.news li.pin{order:-1}
-.news .pin-tag{display:inline-block;background:#b42318;color:#fff;font-size:11.5px;font-weight:700;letter-spacing:.08em;border-radius:3px;padding:1px 8px;margin-right:10px;vertical-align:1px}
-.news li.pin span{font-weight:700;color:var(--navy)}
-.news time{font-family:var(--en);font-weight:600;color:var(--sub);font-size:13px;flex-shrink:0;padding-top:2px}
-@media (max-width:700px){.news .in{flex-direction:column;align-items:flex-start;gap:12px;padding:22px 16px}.news a{flex-direction:column;gap:0}}
+.news .bd{flex:1;min-width:0}
+.news ul{list-style:none}
+.news li a{display:flex;align-items:center;gap:14px;text-decoration:none;font-size:15px;line-height:1.6;padding:10px 4px;border-bottom:1px solid var(--line)}
+.news li a:hover .t{color:var(--blue);text-decoration:underline}
+.news time{font-family:var(--en);font-weight:600;color:var(--sub);font-size:13px;flex:none;width:80px}
+.news .cat{flex:none;width:68px;text-align:center;font-size:12px;font-weight:700;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:3px;line-height:1.8}
+.news .t{min-width:0}
+.news li.pin a{background:#fff;border:2px solid #b42318;border-radius:var(--r);padding:11px 14px;margin-bottom:8px}
+.news li.pin .t{font-weight:700;color:var(--navy)}
+.news .pin-tag{flex:none;background:#b42318;color:#fff;font-size:13px;font-weight:700;letter-spacing:.1em;border-radius:3px;padding:2px 12px}
+.news ul:not(.open) li.old{display:none}
+.news .more{display:block;margin:16px 0 0 auto;font:700 14px/1.5 var(--sans);color:var(--navy);background:#fff;border:1px solid var(--navy);border-radius:999px;padding:9px 24px;cursor:pointer}
+.news .more:hover{background:var(--navy);color:#fff}
+.news .more[hidden]{display:none}
+@media (max-width:700px){.news .in{flex-direction:column;align-items:stretch;gap:10px;padding:22px 16px}.news h2{padding-top:0}.news li:not(.pin) a{flex-wrap:wrap;gap:2px 10px}.news time{width:auto}.news .t{flex-basis:100%}.news li.pin .t{flex-basis:0;flex-grow:1}.news .more{width:100%;margin-left:0}}
 
 /* ---------- 見出し ---------- */
 .sec{padding:120px 0;position:relative}
@@ -660,19 +667,25 @@ table.pw{width:100%;border-collapse:collapse;font-size:14px}
 <section class="news" aria-label="お知らせ">
   <div class="in">
     <h2>NEWS<small>お知らせ</small></h2>
-    <ul>
-      <!-- 固定のお知らせ（常にいちばん上に表示。class="pin" と CSS の order で、上に何を足しても先頭に出ます）。新しいお知らせはこの行の下に足す -->
-      <li class="pin"><a href="policy.html"><time datetime="2026-11-22">2026.11.22</time><span><b class="pin-tag">重要</b>「反社会的勢力の排除およびハラスメント防止に関する基本方針」を掲載しています</span></a></li>
-      <li><a href="kotae-kenkyu.html#douga"><time datetime="2026-12-21">2026.12.21</time><span>積算技術研究室：動画「数字の、内側へ。」を公開しました（自社開発の積算システム ASK の仕組みと操作、答え合わせで差の原因を突き止めるまでを2分半で）</span></a></li>
-      <li><a href="kotae-kenkyu.html#matome"><time datetime="2026-12-19">2026.12.19</time><span>積算技術研究室：研究ノートを11本に。入札前の見込みが公表と同じ金額だった5件と、県の砂防・電線地中化・大型標識などの工事の差の原因を公開しました</span></a></li>
-      <li><a href="kotae-kenkyu.html#norikata"><time datetime="2026-12-19">2026.12.19</time><span>積算技術研究室：研究ノートに、県の河川工事を足しました（少し高く出た原因を9つ全部突き止め、直すと公表価格と同じ金額）</span></a></li>
-      <li><a href="kotae-kenkyu.html#fukaya"><time datetime="2026-12-19">2026.12.19</time><span>積算技術研究室：研究ノートに、深谷市の水道工事を足しました（金額入りの設計書が開示される前でも、公表された2つの金額から差の原因を突き止めた記録）</span></a></li>
-      <li><a href="kotae-kenkyu.html#kyugetsu"><time datetime="2026-12-19">2026.12.19</time><span>積算技術研究室：研究ノートに、県の橋の補修工事と道路改良工事の2件を足しました（差の原因を行ごとに突き止めた記録）</span></a></li>
-      <li><a href="kotae-kenkyu.html"><time datetime="2026-12-19">2026.12.19</time><span>積算技術研究室：答え合わせの研究ノートを始めました（小川町の下水道工事で、公表価格との差の原因を3つ突き止め、直すと千円単位で一致）</span></a></li>
-      <li><a href="sekisan.html#boshu"><time datetime="2026-12-18">2026.12.18</time><span>積算技術研究室：九十九川調節池越流堤工・大河原橋修繕工・大滝トンネル法面工その９の積算の見込みを、入札できる会社さま1社に無料でお渡しします（申込は12月25日まで）</span></a></li>
-      <li><a href="sekisan.html#zouen"><time datetime="2026-12-17">2026.12.17</time><span>積算技術研究室：造園の工事も積算します（小川町立おがわ西小学校校庭改修工事の積算の見込みを、1社さまに無料でお渡しします）</span></a></li>
-      <li><a href="#movie"><time datetime="2026-12-17">2026.12.17</time><span>新しい会社CM「暮らしの足元を、作り、守る。」（65秒）を公開しました</span></a></li>
-      <li><a href="touketsu_2026.mp4?v=2"><time datetime="2026-12-09">2026.12.09</time><span>動画「冬の水道、凍結に備えましょう」を公開しました（凍りやすい場所・防ぎ方・破裂したときの対応、小川町の指定工事店の一覧）</span></a></li>
+    <div class="bd">
+    <ul id="newslist">
+      <!-- 固定のお知らせ（常にいちばん上。社長の指示）。消さない・動かさない -->
+      <li class="pin"><a href="policy.html"><b class="pin-tag">重要</b><span class="t">反社会的勢力の排除・ハラスメント防止に関する基本方針</span></a></li>
+      <!-- 新しいお知らせは、この行の下に1行足すだけ。題名は30字くらいまで。日付順の並べかえ・種類の札・新しい3件だけの表示は、下のスクリプトが自動で行う -->
+      <li><a href="kotae-kenkyu.html#douga"><time datetime="2026-12-21">2026.12.21</time><span class="t">動画「数字の、内側へ。」を公開しました</span></a></li>
+      <li><a href="kotae-kenkyu.html#matome"><time datetime="2026-12-19">2026.12.19</time><span class="t">積算の答え合わせの研究ノートを11本公開しました</span></a></li>
+      <li><a href="sekisan.html#boshu"><time datetime="2026-12-18">2026.12.18</time><span class="t">3つの工事の積算の見込みを、1社さまに無料でお渡しします（12月25日まで）</span></a></li>
+      <li><a href="sekisan.html#zouen"><time datetime="2026-12-17">2026.12.17</time><span class="t">造園工事の積算も始めました（1社さまに無料でお渡しします）</span></a></li>
+      <li><a href="#movie"><time datetime="2026-12-17">2026.12.17</time><span class="t">新しい会社CMを公開しました（65秒）</span></a></li>
+      <li><a href="touketsu_2026.mp4?v=2"><time datetime="2026-12-09">2026.12.09</time><span class="t">動画「冬の水道、凍結に備えましょう」を公開しました</span></a></li>
+      <li><a href="kotae.html"><time datetime="2026-12-08">2026.12.08</time><span class="t">積算の答え合わせの成績を公開しました</span></a></li>
+      <li><a href="sekisan.html"><time datetime="2026-12-05">2026.12.05</time><span class="t">積算技術研究室を設立しました</span></a></li>
+      <li><a href="jokaso.html"><time datetime="2026-11-29">2026.11.29</time><span class="t">浄化槽・水道・下水道の工事のご案内ページを公開しました</span></a></li>
+      <li><a href="blog.html#post-20261128"><time datetime="2026-11-28">2026.11.28</time><span class="t">地震に強い水道管へ</span></a></li>
+      <li><a href="blog.html#post-20261127"><time datetime="2026-11-27">2026.11.27</time><span class="t">ふじみ野市の現場、最終日</span></a></li>
+      <li><a href="blog.html#post-20261122"><time datetime="2026-11-22">2026.11.22</time><span class="t">木部の現場、後半に入りました</span></a></li>
+      <li><a href="blog.html#post-20261117"><time datetime="2026-11-17">2026.11.17</time><span class="t">木部の現場と、少し寂しい紅葉</span></a></li>
+      <li><a href="blog.html#post-20261024"><time datetime="2026-10-24">2026.10.24</time><span class="t">七時半の散歩</span></a></li>
       <!-- 【2027年4月まで非表示】資格支援関係のお知らせ（社長の指示 2026-12-09）。4月になったら下の行をコメントの外に戻す
       <li><a href="shikaku-kyusui.html"><time datetime="2026-11-18">2026.11.18</time><span>「国家資格取得支援プロジェクト」に給水装置工事主任技術者のオリジナル問題集（126問）を追加しました</span></a></li>
       <li><a href="shikaku-haisui.html"><time datetime="2026-11-18">2026.11.18</time><span>「国家資格取得支援プロジェクト」に排水設備工事責任技術者のオリジナル問題集（52問）を追加しました</span></a></li>
@@ -684,16 +697,37 @@ table.pw{width:100%;border-collapse:collapse;font-size:14px}
       <li><a href="shikaku-2kyu-doboku.html"><time datetime="2026-11-16">2026.11.16</time><span>「国家資格取得支援プロジェクト」に2級土木 第一次検定のオリジナル問題集を追加しました</span></a></li>
       <li><a href="shikaku.html"><time datetime="2026-11-15">2026.11.15</time><span>「国家資格取得支援プロジェクト（1級土木 オリジナル問題集）」のページを公開しました</span></a></li>
       -->
-      <li><a href="kotae.html"><time datetime="2026-12-08">2026.12.08</time><span>積算の答え合わせの成績（工事ごとの結果・外れた工事も全部）を公開しました。開札のたびに更新します</span></a></li>
-      <li><a href="jokaso.html"><time datetime="2026-11-29">2026.11.29</time><span>「浄化槽工事・トイレの水洗化」「水道工事・水漏れ修理」「下水道の接続工事」のご案内ページを公開しました</span></a></li>
-      <li><a href="blog.html#post-20261128"><time datetime="2026-11-28">2026.11.28</time><span>社長ブログ「地震に強い水道管へ ── 木部の切り替えと、「当たり前」という成果」</span></a></li>
-      <li><a href="blog.html#post-20261127"><time datetime="2026-11-27">2026.11.27</time><span>社長ブログ「ふじみ野市の現場、最終日 ── 切り替えつなぎこみを終えて」</span></a></li>
-      <li><a href="blog.html#post-20261122"><time datetime="2026-11-22">2026.11.22</time><span>社長ブログ「木部の現場、後半に入りました ── 冬の間のお仕事をお受けします」</span></a></li>
-      <li><a href="blog.html#post-20261117"><time datetime="2026-11-17">2026.11.17</time><span>社長ブログ「木部の現場と、少し寂しい紅葉 ── 晩秋に、AIのことを考える」</span></a></li>
-      <li><a href="sekisan.html"><time datetime="2026-12-05">2026.12.05</time><span>積算技術研究室を設立しました（積算代行のご案内・登録は無料）</span></a></li>
-      <li><a href="blog.html#post-20261024"><time datetime="2026-10-24">2026.10.24</time><span>社長ブログ「七時半の散歩 ── 母のこと、三十年の管のこと」</span></a></li>
     </ul>
+    <button class="more" id="newsmore" type="button" aria-controls="newslist" aria-expanded="false" hidden></button>
+    </div>
   </div>
+<script>
+(function () {
+  var SHOW = 3, ul = document.getElementById('newslist'), btn = document.getElementById('newsmore');
+  function cat(h) {
+    if (/^blog/.test(h)) return 'ブログ';
+    if (/\.mp4|#movie|#douga/.test(h)) return '動画';
+    if (/^(kotae|sekisan)/.test(h)) return '積算';
+    if (/^shikaku/.test(h)) return '資格';
+    return '会社';
+  }
+  var li = [].slice.call(ul.querySelectorAll('li:not(.pin)'));
+  li.map(function (e, i) { return { e: e, i: i, d: e.querySelector('time').getAttribute('datetime') }; })
+    .sort(function (a, b) { return a.d < b.d ? 1 : a.d > b.d ? -1 : a.i - b.i; })
+    .forEach(function (o, n) {
+      var a = o.e.querySelector('a'), c = document.createElement('span');
+      c.className = 'cat'; c.textContent = cat(a.getAttribute('href'));
+      o.e.querySelector('time').insertAdjacentElement('afterend', c);
+      var t = a.querySelector('span:not(.cat)'); if (t) t.classList.add('t');
+      o.e.classList.toggle('old', n >= SHOW);
+      ul.appendChild(o.e);
+    });
+  if (li.length <= SHOW) return;
+  function label(open) { btn.textContent = open ? '閉じる' : '過去のお知らせを見る（ほか' + (li.length - SHOW) + '件）'; btn.setAttribute('aria-expanded', open); }
+  label(false); btn.hidden = false;
+  btn.addEventListener('click', function () { label(ul.classList.toggle('open')); });
+})();
+</script>
 </section>
 
 <!-- 3つの入口・私たちについて -->
