@@ -908,7 +908,7 @@ table.pw{width:100%;border-collapse:collapse;font-size:14px}
       <div class="vlist">
         <button type="button" class="v-item on" data-yt="y0HcMpmDoto" data-poster="img/cm_intelli_poster.jpg"><img src="img/cm_intelli_poster.jpg" alt=""><span><b>CM「暮らしの足元を、作り、守る。」</b><small>65秒・YouTube</small></span></button>
         <button type="button" class="v-item" data-src="arai_cm_v5.mp4" data-poster="arai_cm_v2_poster.jpg"><img src="arai_cm_v2_poster.jpg" alt=""><span><b>CM「水を識り、まちを支える。」</b><small>32秒</small></span></button>
-        <button type="button" class="v-item" data-yt="fFAwgrHFsoc" data-poster="img/sekisan_kenkyu_poster.jpg"><img src="img/sekisan_kenkyu_poster.jpg" alt=""><span><b>積算技術研究室「数字の、内側へ。」</b><small>2分27秒・自社開発の積算システム ASK の中と操作・YouTube</small></span></button>
+        <button type="button" class="v-item" data-yt="TKNPSZbKtYc" data-poster="img/sekisan_kenkyu_poster.jpg"><img src="img/sekisan_kenkyu_poster.jpg" alt=""><span><b>積算技術研究室「数字の、内側へ。」</b><small>2分27秒・自社開発の積算システム ASK の中と操作・YouTube</small></span></button>
         <button type="button" class="v-item" data-src="touketsu_2026.mp4?v=2" data-poster="touketsu_2026_poster.jpg"><img src="touketsu_2026_poster.jpg" alt=""><span><b>冬の水道、凍結に備えましょう</b><small>約1分47秒・声と字幕</small></span></button>
       </div>
     </div>
@@ -1216,7 +1216,7 @@ draw();
 // 動画：CMと会社紹介を切り替える
 var mv=document.getElementById('mv'),vItems=document.querySelectorAll('button.v-item'),mvBox=mv.parentNode;
 function ytFrame(id,title){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1';f.title=title;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;return f}
-function ytLog(title,id){try{window.dataLayer=window.dataLayer||[];(function(){window.dataLayer.push(arguments);})('event',id==='fFAwgrHFsoc'?'douga_sekisan_kenkyu':'douga_cm_intelli',{video_title:title});}catch(e){}}
+function ytLog(title,id){try{window.dataLayer=window.dataLayer||[];(function(){window.dataLayer.push(arguments);})('event',id==='TKNPSZbKtYc'?'douga_sekisan_kenkyu':'douga_cm_intelli',{video_title:title});}catch(e){}}
 function mvClear(){[].forEach.call(mvBox.querySelectorAll('iframe,.yt-cover'),function(n){n.parentNode.removeChild(n)})}
 function mvYt(id,title){mv.pause();mv.hidden=true;mvClear();mvBox.appendChild(ytFrame(id,title));ytLog(title,id)}
 var mvCover=document.getElementById('mvYt');
