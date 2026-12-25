@@ -561,3 +561,8 @@ table.pw{width:100%;border-collapse:collapse;font-size:14px}
 body:has(.ph-top) .hd{background:#fff}
 .t-co h2{font-size:clamp(23px,2.35vw,31px)}
 @media (max-width:480px){.t-sec h2{font-size:24px;letter-spacing:.03em}.est .links .btn{padding:14px 20px;font-size:14px}}
+
+/* 固定のお知らせ2つ目（小川町の入札・無料）2026-12-25 */
+.news .pin-free .pin-tag{background:#ffd400;color:#0b2340}
+.news .pin-free .t{font-weight:700}
+.news li.pin-free a{border-color:#0b2340;background:#fffbe0}
