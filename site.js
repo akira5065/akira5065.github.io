@@ -51,7 +51,7 @@ draw();
 // 動画：CMと会社紹介を切り替える
 var mv=document.getElementById('mv'),vItems=document.querySelectorAll('button.v-item'),mvBox=mv&&mv.parentNode;
 function ytFrame(id,title){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1';f.title=title;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;return f}
-function ytLog(title,id){try{window.dataLayer=window.dataLayer||[];(function(){window.dataLayer.push(arguments);})('event',id==='TKNPSZbKtYc'?'douga_sekisan_kenkyu':'douga_cm_intelli',{video_title:title});}catch(e){}}
+function ytLog(title,id){try{window.dataLayer=window.dataLayer||[];(function(){window.dataLayer.push(arguments);})('event',id==='TKNPSZbKtYc'?'douga_sekisan_kenkyu':id==='x6bu-4b_eh4'?'douga_namae_no_imi':'douga_cm_intelli',{video_title:title});}catch(e){}}
 function mvClear(){[].forEach.call(mvBox.querySelectorAll('iframe,.yt-cover'),function(n){n.parentNode.removeChild(n)})}
 function mvYt(id,title){mv.pause();mv.hidden=true;mvClear();mvBox.appendChild(ytFrame(id,title));ytLog(title,id)}
 var mvCover=document.getElementById('mvYt');
