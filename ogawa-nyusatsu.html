@@ -184,9 +184,45 @@ dl.kind dt{font-weight:700;color:var(--navy)}
   </div></div>
 </section>
 
+<!-- koukoku:start（毎日の自動更新。手で直さない） -->
+<style>
+.kk{padding:36px 0 44px}
+.kk h2{font-weight:800;font-size:clamp(22px,3vw,30px);color:#0b2340;line-height:1.5}
+.kk .asof{font-size:14.5px;color:var(--sub);margin:2px 0 16px}
+.kk ul{list-style:none;border-top:2px solid #0b2340}
+.kk li{padding:18px 2px;border-bottom:1px solid var(--line)}
+.kk li h3{font-size:18.5px;color:var(--navy);line-height:1.6}
+.kk li p{display:flex;flex-wrap:wrap;gap:2px 26px;font-size:15.5px;margin-top:4px}
+.kk .o b{color:#b42318}
+.kk .none{padding:18px 2px;border-bottom:1px solid var(--line)}
+.kk .memo{font-size:14.5px;color:var(--sub);margin-top:14px;line-height:1.9}
+</style>
+<section class="kk" id="koukokuchu">
+  <div class="container">
+    <h2>いま公告中の小川町の一般競争入札</h2>
+    <p class="asof">2026年12月26日現在</p>
+    <ul>
+      <li data-open="2027-01-12"><h3>小川町立おがわ西小学校校庭改修工事</h3>
+        <p><span>工種：造園</span><span>公開：12月17日（木）</span><span class="o">開札：<b>1月12日（火）</b></span></p></li>
+      <li data-open="2027-01-27"><h3>小川町立図書館 空調設備改修工事</h3>
+        <p><span>工種：管</span><span>公開：12月25日（金）</span><span class="o">開札：<b>1月27日（水）</b></span></p></li>
+    </ul>
+    <p class="none" hidden>いま、ご案内できる公告中の工事はありません。</p>
+    <p class="memo">見込みをご希望の方は、工事名をお知らせください。当社が参加する工事は載せていません。<br>参加申請や質問の締切は開札日より前です。日程は変わることがありますので、必ず町の公告でお確かめください。</p>
+  </div>
+</section>
+<script>
+// 開札日を過ぎた工事は、更新前でも表示しない
+(function(){var n=new Date(Date.now()+324e5).toISOString().slice(0,10),k=document.getElementById('koukokuchu'),c=0;
+k.querySelectorAll('li').forEach(function(l){if(l.dataset.open<n)l.remove();else c++;});
+if(!c)k.querySelector('.none').hidden=false;})();
+</script>
+<!-- koukoku:end -->
+
 <nav class="toc" aria-label="この頁の目次">
   <div class="container">
     <ul>
+      <li><a href="#koukokuchu">いま公告中の工事</a></li>
       <li><a href="#naiyou">お出しするもの</a></li>
       <li><a href="#osusume">こんな会社様に</a></li>
       <li><a href="#yakusoku">お約束</a></li>
