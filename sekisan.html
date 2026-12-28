@@ -288,15 +288,17 @@ ol.steps li{margin:6px 0}
 </section>
 
 <nav class="toc" aria-label="この頁の目次">
-  <div class="container"><ul><li><a href="#henkan">変換サービス（動画）</a></li><li><a href="#tsuyomi">3つの強み</a></li><li><a href="#boshu">受付終了（3件）</a></li><li><a href="#boshu2" id="bo-nav">募集中（<span class="bo-n">19</span>件）</a></li><li><a href="#zouen">造園の工事</a></li><li><a href="#seiseki">成績</a></li><li><a href="kotae.html">答え合わせの全件</a></li><li><a href="#owatashi">お渡しするもの</a></li><li><a href="#touroku">登録（無料）</a></li><li><a href="#shikata">登録のしかた</a></li><li><a href="#ryoukin">料金</a></li><li><a href="#kojin">個人情報の取り扱い</a></li><li><a href="#faq">よくある質問</a></li></ul></div>
+  <div class="container"><ul><li id="henkan-nav"><a href="#henkan">変換サービス（動画）</a></li><li><a href="#tsuyomi">3つの強み</a></li><li><a href="#boshu">受付終了（3件）</a></li><li><a href="#boshu2" id="bo-nav">募集中（<span class="bo-n">19</span>件）</a></li><li><a href="#zouen">造園の工事</a></li><li><a href="#seiseki">成績</a></li><li><a href="kotae.html">答え合わせの全件</a></li><li><a href="#owatashi">お渡しするもの</a></li><li><a href="#touroku">登録（無料）</a></li><li><a href="#shikata">登録のしかた</a></li><li><a href="#ryoukin">料金</a></li><li><a href="#kojin">個人情報の取り扱い</a></li><li><a href="#faq">よくある質問</a></li></ul></div>
 </nav>
 
 <main class="doc">
   <div class="container">
 
+<!-- 変換サービスの無料は令和9年3月31日まで（社長の指示 2026-12-28）。2027年4月1日0時に、動画・案内文・目次のボタンが自動で消える -->
 <section class="chap" id="henkan"><h2><small>MOVIE</small>設計書の変換サービス（無料・3月末まで）</h2>
 <video width="1920" height="1080" controls preload="metadata" playsinline poster="henkan_2026_12_28_poster.jpg" aria-label="設計書の変換サービスの紹介動画（音声つき・約1分52秒）" style="display:block;width:100%;height:auto;border-radius:10px;background:#0b2340"><source src="henkan_2026_12_28.mp4" type="video/mp4"></video>
 <p class="lead" style="margin-top:18px">画像だけのPDFや文字化けした設計書を、テキスト形式に直してお渡しします。令和9年3月31日までのご依頼は無料です。エクセルで取り込むソフトなど、形式により少々お時間をいただく場合があります。</p>
+<script>if (Date.now() >= Date.parse('2027-04-01T00:00:00+09:00')) { document.getElementById('henkan').remove(); document.getElementById('henkan-nav').remove(); }</script>
 </section>
 
 <section class="chap" id="tsuyomi"><h2><small>DIVISION</small>積算技術研究室を設立しました</h2>
