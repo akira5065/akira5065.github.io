@@ -6,7 +6,6 @@
   var VIDEOS = [
     { d: '2027-01-02', t: '本管CADの使い方（管割図のPDFを、動かせる部品に）', len: '7:17', yt: 'aH0FPA_zbw0', img: 'img/honkan_cad_poster.jpg' },
     { d: '2027-01-02', t: '市町村の申請図面の作り方', len: '5:12', yt: 'B9KCCBb1cIk', img: 'img/shinsei_zumen_poster.jpg' },
-    { d: '2027-01-02', t: '図面ソフト「新井設備CAD ARAIZ」の使い方', len: '6:35', yt: 'OaEXRos67PI', img: 'img/arai_cad_poster.jpg' },
     { d: '2026-12-28', t: '読めない設計書を、無料で変換します', len: '1:52', src: 'henkan_2026_12_28.mp4', img: 'henkan_2026_12_28_poster.jpg', until: '2027-04-01' },
     { d: '2026-12-21', t: '積算技術研究室「数字の、内側へ。」', len: '2:27', yt: 'TKNPSZbKtYc', img: 'img/sekisan_kenkyu_poster.jpg' },
     { d: '2026-12-17', t: '会社CM「暮らしの足元を、作り、守る。」', len: '1:05', yt: 'y0HcMpmDoto', img: 'img/cm_intelli_poster.jpg' },
