@@ -1,0 +1,86 @@
+/* 表紙：1画面目を低くして、すぐ下に「最新動画」と「積算物件」を並べる */
+.hero.low,.hero.low .in{min-height:620px}
+.hero.low .in{padding-top:104px;padding-bottom:112px}
+.hero.low h1{font-size:clamp(38px,4.2vw,58px);margin:14px 0 10px}
+.hero.low .btns{margin-top:22px}
+.hero.low .cm-play{margin-top:18px}
+.hero.low .cred{padding:13px 24px}
+.hero.low .scroll{display:none}
+.hero.low .ph{background-position:72% 22%}
+
+.cv{background:#fff;padding:52px 0 64px}
+.cv .wrap{max-width:1320px;margin:0 auto;padding:0 28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:52px;align-items:start}
+.cv-h{display:flex;align-items:baseline;justify-content:space-between;gap:6px 20px;flex-wrap:wrap;border-bottom:3px solid var(--navy);padding-bottom:12px;margin-bottom:18px}
+.cv-h h2{font-family:var(--serif);font-size:30px;letter-spacing:.06em;line-height:1.3;color:var(--navy)}
+.cv-h a{font-size:14.5px;font-weight:700;color:var(--blue);text-decoration:none;padding:6px 0}
+.cv-h a:hover{text-decoration:underline}
+.cv-h a::after{content:" →"}
+
+/* 動画 */
+.vd{display:block;align-self:start;width:100%;border:0;background:none;padding:0;text-align:left;font-family:inherit;color:inherit;cursor:pointer}
+.vd .im{position:relative;display:block;overflow:hidden;border-radius:var(--r);background:var(--navy)}
+.vd img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .5s}
+.vd:hover img{transform:scale(1.03)}
+.vd .im::after{content:"";position:absolute;left:10px;bottom:10px;width:40px;height:40px;border-radius:50%;background:rgba(11,35,64,.86) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6.5v11l9-5.5z' fill='%23fff'/%3E%3C/svg%3E") center/26px no-repeat;box-shadow:0 0 0 3px rgba(255,255,255,.85)}
+.vd .len{position:absolute;right:8px;bottom:8px;background:rgba(5,15,28,.86);color:#fff;font-size:13px;font-weight:700;line-height:1;padding:6px 8px;border-radius:3px}
+.vd .new{position:absolute;left:0;top:0;background:#b42318;color:#fff;font-size:13px;font-weight:700;line-height:1;padding:8px 12px}
+.vd b{display:block;color:var(--navy);line-height:1.55;margin-top:10px;font-size:15px}
+.vd:hover b{color:var(--blue);text-decoration:underline}
+.vd small{display:block;color:var(--sub);font-size:13px}
+.vd.big .im::after{left:16px;bottom:16px;width:64px;height:64px;background-size:38px}
+.vd.big b{font-size:20px;margin-top:12px}
+.vd.big small{font-size:14px}
+.vd:focus-visible,.cv button:focus-visible,.cv a:focus-visible{outline:3px solid var(--water);outline-offset:3px}
+.vds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px;margin-top:22px}
+
+/* 積算物件 */
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.tabs button{min-height:54px;border:1.5px solid var(--navy);background:#fff;color:var(--navy);font:700 15px/1.3 var(--sans);border-radius:var(--r);cursor:pointer;padding:6px}
+.tabs button span{font-size:13px;font-weight:700}
+.tabs button[aria-selected=true]{background:var(--navy);color:#fff}
+.tabs button:hover:not([aria-selected=true]){background:var(--sky)}
+.pane>p{font-size:14.5px;line-height:1.75;margin:14px 0 6px;color:#3a4855}
+.pane ul{list-style:none;border-top:1px solid var(--line)}
+.jb a{display:grid;grid-template-columns:112px minmax(0,1fr);gap:16px;align-items:center;text-decoration:none;padding:12px 4px;border-bottom:1px solid var(--line)}
+.jb a:hover{background:var(--bg)}
+.jb a:hover b{color:var(--blue)}
+.jb .dt{text-align:center;background:var(--sky);color:var(--navy);border-radius:var(--r);padding:8px 4px;font-size:12.5px;line-height:1.35;font-weight:700}
+.jb .dt strong{display:block;font-size:19px;letter-spacing:.01em;line-height:1.35}
+.jb .dt.soon{background:#b42318;color:#fff}
+.jb .dt.free{background:#ffd400}
+.jb b{display:block;color:var(--navy);font-size:15.5px;line-height:1.5}
+.jb small{display:block;font-size:13px;line-height:1.6;color:var(--sub)}
+.jb .ok{background:#e4f2e6;color:#1d5c2b}
+.jb .ng{background:#fbe9e7;color:#8f1d14}
+.mr{display:block;width:100%;min-height:50px;margin-top:16px;border:1.5px solid var(--navy);background:#fff;color:var(--navy);font:700 15px/1.4 var(--sans);border-radius:999px;cursor:pointer}
+.mr:hover{background:var(--navy);color:#fff}
+.sc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+.sc div{background:var(--navy);color:#fff;border-radius:var(--r);padding:12px 16px;font-size:13px;line-height:1.5}
+.sc strong{display:block;font-size:25px;line-height:1.3}
+.sc strong i{font-style:normal;font-size:15px}
+.cv [hidden]{display:none!important}
+
+/* お知らせは、そのすぐ下に */
+.cv+.news{border-top:1px solid var(--line)}
+
+@media (max-width:980px){
+  .hero.low,.hero.low .in{min-height:0}
+  .hero.low .in{padding:24px 16px 26px}
+  .hero.low .ph{height:50vw;min-height:210px;background-position:74% 12%}
+  .hero.low::before{top:calc(64px + min(max(210px,50vw),520px) - 6px)}
+  .cv{padding:36px 0 44px}
+  .cv .wrap{grid-template-columns:minmax(0,1fr);gap:48px;padding:0 16px}
+}
+@media (max-width:600px){
+  .hero.low .creds .row{grid-template-columns:1fr}
+  .hero.low .cred{padding:10px 16px}
+  .cv-h h2{font-size:26px}
+  .vd.big b{font-size:18px}
+  .vds{gap:20px 12px}
+  .vd b{font-size:14px}
+  .vds .vd .im::after{left:8px;bottom:8px;width:32px;height:32px}
+  .tabs button{font-size:14px}
+  .tabs button span{display:block}
+  .jb a{grid-template-columns:88px minmax(0,1fr);gap:12px}
+  .jb .dt strong{font-size:17px}
+}

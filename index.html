@@ -44,6 +44,7 @@ if (/github\.io$/.test(location.hostname)) {
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="cover.css">
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
@@ -89,7 +90,7 @@ if (/github\.io$/.test(location.hostname)) {
 
 <main>
 <!-- 1画面目：CMの女性（台所）。社長「表紙の女の人はこれでいい」2026-12-24 -->
-<section class="hero" aria-label="ごあいさつ">
+<section class="hero low" aria-label="ごあいさつ">
   <div class="ph" role="img" aria-label="台所で水道の水を飲む女性（当社CMより）"></div>
   <div class="veil"></div>
   <div class="stripe s1"></div><div class="stripe s2"></div>
@@ -111,6 +112,30 @@ if (/github\.io$/.test(location.hostname)) {
     </div>
   </div>
   <span class="scroll">SCROLL</span>
+</section>
+
+<!-- 最新動画と積算物件（中身は cover.js が入れます） -->
+<section class="cv" aria-label="最新動画と積算物件">
+  <div class="wrap">
+    <div id="saishin-douga">
+      <div class="cv-h"><h2>最新動画</h2><a href="kaisha.html#movie">動画をもっと見る</a></div>
+      <div id="vMain"></div>
+      <div class="vds" id="vSub"></div>
+    </div>
+    <div id="sekisan-bukken">
+      <div class="cv-h"><h2>積算物件</h2><a href="sekisan.html">積算技術研究室へ</a></div>
+      <div class="tabs" role="tablist" aria-label="積算物件の種類">
+        <button type="button" role="tab" aria-selected="true" aria-controls="p-a">申込受付中 <span id="n-a"></span></button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="p-b" tabindex="-1">開札待ち <span id="n-b"></span></button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="p-c" tabindex="-1">開札の結果</button>
+      </div>
+      <div class="pane" id="p-a" role="tabpanel"><p>予定価格などの<b>当社の見込み</b>を、入札できる会社さまに<b>無料</b>でお渡しします。地域などの条件は、工事名を押して確かめられます。</p><ul id="l-a"></ul><button type="button" class="mr" id="m-a" hidden></button></div>
+      <div class="pane" id="p-b" role="tabpanel" hidden><p>申込の受付が終わり、開札を待っている工事です。見込みの金額は、開札まで出しません。</p><ul id="l-b"></ul><button type="button" class="mr" id="m-b" hidden></button></div>
+      <div class="pane" id="p-c" role="tabpanel" hidden>
+        <div class="sc"><div><strong><span id="s-in"></span><i> ／ <span id="s-all"></span>件</i></strong>予定価格との差が±1%以内</div><div><strong><span id="s-just"></span><i>件</i></strong>予定価格が1円まで一致</div></div>
+        <p>当社の見込みと、公表された予定価格との差です。外れた工事も載せています（成績は<span id="s-asof"></span>現在）。</p><ul id="l-c"></ul><button type="button" class="mr" id="m-c" hidden></button></div>
+    </div>
+  </div>
 </section>
 
 <!-- お知らせ -->
@@ -351,7 +376,13 @@ if (/github\.io$/.test(location.hostname)) {
   </div>
 </div>
 
+<div class="modal" id="vModal" role="dialog" aria-modal="true" aria-label="動画">
+  <div class="box"><button class="x" type="button" aria-label="閉じる">×</button><div id="vBox"></div><p class="cap"></p></div>
+</div>
+
 <script src="site.js"></script>
+<script>/* 積算物件の控え */window.COVER_DATA={"jobs": [{"n": "総土除）河川改修（補助）工事（九十九川調節池越流堤工）", "by": "埼玉県 東松山県土整備事務所", "open": "2027-01-06", "close": "2026-12-25T17:00:00+09:00", "k": "土木 特Ａ級", "url": "sekisan.html#boshu2"}, {"n": "総土除）橋りょう修繕工事（大河原橋修繕工）", "by": "埼玉県 東松山県土整備事務所", "open": "2027-01-06", "close": "2026-12-25T17:00:00+09:00", "k": "土木 特Ａ級・Ａ級", "url": "sekisan.html#boshu2"}, {"n": "総土除）道路改築工事（大滝トンネル法面工その９）", "by": "埼玉県 西関東連絡道路建設事務所", "open": "2027-01-08", "close": "2026-12-25T17:00:00+09:00", "k": "土木 特Ａ級・Ａ級", "url": "sekisan.html#boshu2"}, {"n": "交通安全施設整備工事（新宿工区その２）６２１", "by": "埼玉県 本庄県土整備事務所", "open": "2027-01-07", "close": "2026-12-28T17:00:00+09:00", "k": "土木 特Ａ・Ａ・Ｂ級", "url": "sekisan.html#boshu2"}, {"n": "道路改築工事（長尾根バイパスアクセス道路部橋梁護岸工）", "by": "埼玉県 西関東連絡道路建設事務所", "open": "2027-01-08", "close": "2026-12-28T17:00:00+09:00", "k": "土木 Ａ・Ｂ・Ｃ級", "url": "sekisan.html#boshu2"}, {"n": "橋りょう修繕工事（拾六間歩道橋修繕工）７５３", "by": "埼玉県 熊谷県土整備事務所", "open": "2027-01-08", "close": "2026-12-28T17:00:00+09:00", "k": "土木 Ｂ・Ｃ級", "url": "sekisan.html#boshu2"}, {"n": "市道Ａ第４０２号線配水管受託工事", "by": "狭山市", "open": "2027-01-08", "close": "2026-12-28T17:00:00+09:00", "k": "管工事（総合評定値 800点未満）", "url": "sekisan.html#boshu2"}, {"n": "災害防除工事（岩田Ａ１１１工区）", "by": "埼玉県 秩父県土整備事務所", "open": "2027-01-12", "close": "2026-12-28T17:00:00+09:00", "k": "土木 Ｂ・Ｃ級", "url": "sekisan.html#boshu2"}, {"n": "災害防除工事（芦ヶ久保Ｇ１４２工区）", "by": "埼玉県 秩父県土整備事務所", "open": "2027-01-12", "close": "2026-12-28T17:00:00+09:00", "k": "土木 Ｂ・Ｃ級", "url": "sekisan.html#boshu2"}, {"n": "右岸流域処理場（和光）場内整備工事", "by": "埼玉県 荒川右岸下水道事務所", "open": "2027-01-14", "close": "2027-01-04T17:00:00+09:00", "k": "土木 Ａ・Ｂ・Ｃ級", "url": "sekisan.html#boshu2"}, {"n": "河川改修事業（国庫）工事（大枝人道橋下部工その２）", "by": "埼玉県 総合治水事務所", "open": "2027-01-15", "close": "2027-01-04T17:00:00+09:00", "k": "土木 特Ａ・Ａ級", "url": "sekisan.html#boshu2"}, {"n": "配水管布設替工事（Ｒ８－５）", "by": "白岡市", "open": "2027-01-15", "close": "2027-01-04T17:00:00+09:00", "k": "土木 Ｂ・Ｃ級", "url": "sekisan.html#boshu2"}, {"n": "河川改修工事（赤平川護岸工その１）", "by": "埼玉県 秩父県土整備事務所", "open": "2027-01-19", "close": "2027-01-04T17:00:00+09:00", "k": "土木 特Ａ・Ａ級", "url": "sekisan.html#boshu2"}, {"n": "川の再生推進工事（下流スロープ整備工）", "by": "埼玉県 総合治水事務所", "open": "2027-01-19", "close": "2027-01-06T17:00:00+09:00", "k": "土木 Ａ・Ｂ級", "url": "sekisan.html#boshu2"}, {"n": "河川改修（水辺）工事（鴨川防草対策工）", "by": "埼玉県 北本県土整備事務所", "open": "2027-01-20", "close": "2027-01-06T17:00:00+09:00", "k": "土木 Ｂ・Ｃ級", "url": "sekisan.html#boshu2"}, {"n": "（ゼ債）総若加）河改（水辺）（入間川防草対策工）３", "by": "埼玉県 川越県土整備事務所", "open": "2027-01-20", "close": "2027-01-06T17:00:00+09:00", "k": "土木 Ａ・Ｂ級", "url": "sekisan.html#boshu2"}, {"n": "（ゼ債）総若加）河改（水辺）（入間川防草対策工）４", "by": "埼玉県 川越県土整備事務所", "open": "2027-01-20", "close": "2027-01-06T17:00:00+09:00", "k": "土木 Ａ・Ｂ級", "url": "sekisan.html#boshu2"}, {"n": "（ゼ債）総若加）河改（水辺）（小畔川防草対策工）２", "by": "埼玉県 川越県土整備事務所", "open": "2027-01-20", "close": "2027-01-06T17:00:00+09:00", "k": "土木 Ａ・Ｂ級", "url": "sekisan.html#boshu2"}, {"n": "橋補（坂の下２号橋補修工）", "by": "埼玉県 川越県土整備事務所", "open": "2027-01-20", "close": "2027-01-06T17:00:00+09:00", "k": "土木 特Ａ・Ａ級", "url": "sekisan.html#boshu2"}, {"n": "総土除）橋りょう修繕工事（呉服跨線橋耐震補強工）その７", "by": "埼玉県 入札課", "open": "2027-01-20", "close": "2027-01-06T17:00:00+09:00", "k": "土木 特Ａ級", "url": "sekisan.html#boshu2"}, {"n": "災害防除工事（太駄工区）０５６", "by": "埼玉県 本庄県土整備事務所", "open": "2027-01-21", "close": "2027-01-06T17:00:00+09:00", "k": "土木 特Ａ・Ａ級", "url": "sekisan.html#boshu2"}, {"n": "道路環境整備工事（側溝整備工）間口工区", "by": "埼玉県 行田県土整備事務所", "open": "2027-01-21", "close": "2027-01-06T17:00:00+09:00", "k": "土木 Ｂ・Ｃ級", "url": "sekisan.html#boshu2"}, {"n": "６０５４橋りょう補修工事（豊橋・小渕橋補修工）", "by": "埼玉県 越谷県土整備事務所", "open": "2027-01-21", "close": "2027-01-06T17:00:00+09:00", "k": "土木 Ａ・Ｂ級", "url": "sekisan.html#boshu2"}, {"n": "中川流域処理場第２沈砂池ポンプ棟接続施設付帯その２工事", "by": "埼玉県 中川下水道事務所", "open": "2027-01-25", "close": "2027-01-12T17:00:00+09:00", "k": "土木 特Ａ・Ａ級", "url": "sekisan.html#boshu2"}, {"n": "総地加）橋りょう修繕工事（熊谷大橋耐震補強工Ｐ７・Ｐ２０）３５８", "by": "埼玉県 熊谷県土整備事務所", "open": "2027-01-26", "close": "2027-01-12T17:00:00+09:00", "k": "土木 特Ａ・Ａ級", "url": "sekisan.html#boshu2"}, {"n": "橋りょう架換工事（片柳二号橋架換工その５）", "by": "埼玉県 飯能県土整備事務所", "open": "2027-01-26", "close": "2027-01-12T17:00:00+09:00", "k": "土木 特Ａ・Ａ級", "url": "sekisan.html#boshu2"}, {"n": "河川改修事業工事（中川・島川橋Ａ２橋台撤去工）", "by": "埼玉県 杉戸県土整備事務所", "open": "2027-01-28", "close": "2027-01-12T17:00:00+09:00", "k": "土木 特Ａ・Ａ級", "url": "sekisan.html#boshu2"}, {"n": "総Ａ除）橋修（県単）（富士見高架橋橋脚耐震補強工）", "by": "埼玉県 入札課", "open": "2027-02-02", "close": "2027-01-12T17:00:00+09:00", "k": "土木 特Ａ級", "url": "sekisan.html#boshu2"}, {"n": "小川町立おがわ西小学校校庭改修工事", "by": "小川町", "open": "2027-01-12", "close": "", "k": "工種 造園", "url": "ogawa-nyusatsu.html"}, {"n": "小川町立図書館 空調設備改修工事", "by": "小川町", "open": "2027-01-27", "close": "", "k": "工種 管", "url": "ogawa-nyusatsu.html"}], "res": [{"d": "2026.12.08", "by": "埼玉県", "n": "総地加）橋りょう修繕工事（大木前橋修繕工）", "kind": "本番（仕上げた積算）", "mi": "60,664,000", "ko": "60,616,000", "sa": "+0.08%"}, {"d": "2026.12.02", "by": "熊谷市", "n": "御正新田地内配水管改良工事", "kind": "自動の見込み", "mi": "16,140,000", "ko": "16,660,000", "sa": "-3.12%"}, {"d": "2026.11.27", "by": "さいたま市", "n": "拡第５３２５号配水支管布設工事", "kind": "自動の見込み", "mi": "17,380,000", "ko": "17,510,000", "sa": "-0.74%"}, {"d": "2026.11.26", "by": "和光市", "n": "市道431号線配水管布設替え工事", "kind": "単価の空欄あり（33行）", "mi": "20,400,000", "ko": "31,500,000", "sa": "-35.24%"}, {"d": "2026.11.19", "by": "深谷市", "n": "深谷市水道事業 配水管布設工事（本拡8-2工区）", "kind": "自動の見込み", "mi": "100,760,000", "ko": "100,910,000", "sa": "-0.15%"}, {"d": "2026.11.13", "by": "さいたま市", "n": "拡第５３２４号配水支管布設工事", "kind": "自動の見込み", "mi": "13,910,000", "ko": "13,890,000", "sa": "+0.14%"}, {"d": "2026.11.13", "by": "さいたま市", "n": "拡第５３２７号配水支管布設工事", "kind": "自動の見込み", "mi": "12,370,000", "ko": "12,340,000", "sa": "+0.24%"}, {"d": "2026.11.13", "by": "さいたま市", "n": "拡第５３２８号配水支管布設工事", "kind": "自動の見込み", "mi": "12,330,000", "ko": "13,070,000", "sa": "-5.66%"}, {"d": "2026.11.13", "by": "さいたま市", "n": "拡第５３２９号配水支管布設工事", "kind": "自動の見込み", "mi": "16,500,000", "ko": "16,510,000", "sa": "-0.06%"}, {"d": "2026.11.13", "by": "さいたま市", "n": "拡第５３３２号配水支管布設工事", "kind": "自動の見込み", "mi": "11,390,000", "ko": "11,390,000", "sa": "+0.00%"}, {"d": "2026.11.13", "by": "さいたま市", "n": "拡第５３３３号配水支管布設工事", "kind": "自動の見込み", "mi": "18,450,000", "ko": "18,470,000", "sa": "-0.11%"}, {"d": "2026.11.13", "by": "さいたま市", "n": "拡第５３３４号配水支管布設工事", "kind": "自動の見込み", "mi": "9,040,000", "ko": "9,040,000", "sa": "+0.00%"}], "asof": "2026年12月28日", "all": 81, "just": 8, "in1": 51};</script>
+<script src="cover.js"></script>
 <script>
 /* 最後の申込の締切（2027年1月12日17時）を過ぎたら、お知らせを「受付終了」に変えます */
 (function(){var e=document.getElementById('bo-news');if(e&&Date.now()>=Date.parse('2027-01-12T17:00:00+09:00'))e.textContent='（受付は終了しました）';})();
